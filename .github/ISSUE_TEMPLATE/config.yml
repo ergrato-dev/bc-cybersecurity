@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discusiones
+    url: https://github.com/epti-dev/bc-cybersecurity/discussions
+    about: Usa GitHub Discussions para preguntas generales, ideas o comentarios.
+  - name: 🔒 Reportar Vulnerabilidad
+    url: https://github.com/epti-dev/bc-cybersecurity/security/advisories/new
+    about: Para reportar vulnerabilidades de seguridad de forma privada.
+  - name: 📚 Documentación
+    url: https://github.com/epti-dev/bc-cybersecurity/tree/main/_docs
+    about: Consulta la documentación antes de abrir un issue.

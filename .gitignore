@@ -1,0 +1,233 @@
+# =============================================================================
+# .gitignore - Bootcamp Cybersecurity
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Soluciones (solo para instructores)
+# -----------------------------------------------------------------------------
+**/solution/
+**/solutions/
+
+# -----------------------------------------------------------------------------
+# Entornos de desarrollo
+# -----------------------------------------------------------------------------
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# -----------------------------------------------------------------------------
+# IDEs y editores
+# -----------------------------------------------------------------------------
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Vim
+*.swp
+*.swo
+*~
+
+# -----------------------------------------------------------------------------
+# Sistema operativo
+# -----------------------------------------------------------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+
+# -----------------------------------------------------------------------------
+# Logs y archivos temporales
+# -----------------------------------------------------------------------------
+*.log
+*.tmp
+*.temp
+*.bak
+*.backup
+logs/
+tmp/
+temp/
+
+# -----------------------------------------------------------------------------
+# Labs y entornos de práctica
+# -----------------------------------------------------------------------------
+
+# Resultados de escaneos (pueden contener info sensible)
+labs/results/
+labs/output/
+labs/scans/
+**/scan-results/
+**/nmap-output/
+
+# Capturas de tráfico
+*.pcap
+*.pcapng
+*.cap
+
+# Wordlists descargadas (muy grandes)
+labs/wordlists/*.txt
+!labs/wordlists/example.txt
+
+# Hashes y passwords crackeados
+*.pot
+*.hash
+*.hashes
+cracked/
+
+# Exploits descargados
+exploits/
+payloads/
+
+# VMs y discos
+*.vmdk
+*.vdi
+*.vhd
+*.ova
+*.ovf
+
+# -----------------------------------------------------------------------------
+# Docker
+# -----------------------------------------------------------------------------
+# No ignorar docker-compose.yml (lo necesitamos)
+# Pero sí ignorar volúmenes persistentes
+docker-volumes/
+.docker/
+
+# -----------------------------------------------------------------------------
+# Herramientas de seguridad
+# -----------------------------------------------------------------------------
+
+# Metasploit
+.msf4/
+
+# Burp Suite
+*.burp
+burp-projects/
+
+# SQLMap
+.sqlmap/
+
+# Responder
+Responder-logs/
+
+# -----------------------------------------------------------------------------
+# Datos sensibles
+# -----------------------------------------------------------------------------
+
+# Nunca commitear credenciales
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+*.gpg
+secrets/
+credentials/
+.secrets
+
+# API keys y tokens
+.env
+.env.local
+.env.*.local
+*.env
+
+# Configuraciones locales
+config.local.*
+local-settings.*
+
+# -----------------------------------------------------------------------------
+# Documentación generada
+# -----------------------------------------------------------------------------
+_site/
+.jekyll-cache/
+docs/_build/
+site/
+
+# PDFs generados (excepto los que queremos incluir)
+# *.pdf
+
+# -----------------------------------------------------------------------------
+# Testing
+# -----------------------------------------------------------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# -----------------------------------------------------------------------------
+# Dependencias
+# -----------------------------------------------------------------------------
+node_modules/
+package-lock.json
+yarn.lock
+uv.lock
+
+# -----------------------------------------------------------------------------
+# Otros
+# -----------------------------------------------------------------------------
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Coverage reports
+coverage/
+*.lcov
+
+# Build outputs
+out/
+output/
