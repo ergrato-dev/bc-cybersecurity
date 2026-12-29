@@ -16,6 +16,8 @@
 
 ---
 
+> 🚧 **Under construction: 1 of 8 weeks published.** Week 01 is available today; the rest are pending and their syllabus may change.
+
 ## 📋 Description
 
 Intensive **8-week (2 months)** bootcamp focused on **Cybersecurity** from fundamentals to intermediate level. Based on **Harvard's CS50 Cybersecurity** content, designed to train ethical professionals capable of protecting systems, data, and networks.

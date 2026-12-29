@@ -16,6 +16,8 @@
 
 ---
 
+> 🚧 **En construcción: 1 de 8 semanas publicadas.** Hoy está disponible la semana 01; el resto está pendiente y su temario puede cambiar.
+
 ## 📋 Descripción
 
 Bootcamp intensivo de **8 semanas (2 meses)** enfocado en **Ciberseguridad** desde los fundamentos hasta nivel intermedio. Basado en el contenido de **CS50 Cybersecurity de Harvard**, diseñado para formar profesionales éticos capaces de proteger sistemas, datos y redes.
