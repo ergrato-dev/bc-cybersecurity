@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Tabla precalculada contra sal</title>
+  <desc id="d">Una cadena arcoíris alterna hash y reducción y guarda solo inicio y final. Con sal distinta por usuario, la misma clave produce hashes distintos y la tabla no sirve.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="420" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Tabla precalculada contra sal</text>
+  <line x1="170" y1="116" x2="198" y2="116" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="345" y1="116" x2="373" y2="116" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="520" y1="116" x2="548" y2="116" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="695" y1="116" x2="723" y2="116" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="260" y1="266" x2="400" y2="266" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="260" y1="351" x2="400" y2="351" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="25" y="85" width="145" height="62" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="97.5" y="110.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">dragon</text>
+  <text x="97.5" y="131.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">inicio: se guarda</text>
+  <rect x="200" y="85" width="145" height="62" rx="8" fill="#161b22" stroke="#6e7681" stroke-width="2"/>
+  <text x="272.5" y="110.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">71c0…</text>
+  <text x="272.5" y="131.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">hash</text>
+  <rect x="375" y="85" width="145" height="62" rx="8" fill="#161b22" stroke="#6e7681" stroke-width="2"/>
+  <text x="447.5" y="110.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">kpt42</text>
+  <text x="447.5" y="131.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">reducción 1</text>
+  <rect x="550" y="85" width="145" height="62" rx="8" fill="#161b22" stroke="#6e7681" stroke-width="2"/>
+  <text x="622.5" y="110.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">b93e…</text>
+  <text x="622.5" y="131.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">hash</text>
+  <rect x="725" y="85" width="145" height="62" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="797.5" y="110.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">luna7</text>
+  <text x="797.5" y="131.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">final: se guarda</text>
+  <rect x="60" y="235" width="200" height="62" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="160" y="260.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">ana: dragon</text>
+  <text x="160" y="281.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">sal 9f3a…</text>
+  <rect x="60" y="320" width="200" height="62" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="160" y="345.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">luis: dragon</text>
+  <text x="160" y="366.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">sal 02bd…</text>
+  <rect x="400" y="235" width="170" height="62" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="485" y="271" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">71c0…</text>
+  <rect x="400" y="320" width="170" height="62" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="485" y="356" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">e84f…</text>
+  <text x="450" y="68" font-size="15" fill="#d29922" text-anchor="middle">Sin sal: una cadena sirve contra todos los sitios</text>
+  <text x="450" y="205" font-size="15" fill="#3fb950" text-anchor="middle">Con sal: misma clave, resultados distintos</text>
+  <text x="735" y="300" font-size="15" fill="#9aa4af" text-anchor="middle">Haría falta una tabla</text>
+  <text x="735" y="325" font-size="15" fill="#9aa4af" text-anchor="middle">por cada sal</text>
+</svg>

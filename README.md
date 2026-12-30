@@ -16,7 +16,7 @@
 
 ---
 
-> 🚧 **En construcción: 3 de 16 semanas publicadas.** Hoy están disponibles las semanas 01 a 03; el resto está pendiente y su temario puede cambiar.
+> 🚧 **En construcción: 4 de 16 semanas publicadas.** Hoy están disponibles las semanas 01 a 04; el resto está pendiente y su temario puede cambiar.
 
 ## 📋 Descripción
 
@@ -112,7 +112,7 @@ bootcamp/week-XX/
 | [01](bootcamp/week-01/README.md) | [Introducción y fundamentos](bootcamp/week-01/README.md) | Triada CIA, threat modeling, análisis de riesgos |
 | [02](bootcamp/week-02/README.md) | [Seguridad de cuentas](bootcamp/week-02/README.md) | Contraseñas, gestores de contraseñas, 2FA/MFA, passkeys |
 | [03](bootcamp/week-03/README.md) | [Phishing e ingeniería social](bootcamp/week-03/README.md) | Phishing, pretexting, fraude con IA, reporte de incidentes |
-| 04 | Hashing | Funciones hash criptográficas, sal, rainbow tables, almacenamiento de contraseñas |
+| [04](bootcamp/week-04/README.md) | [Hashing](bootcamp/week-04/README.md) | Funciones hash criptográficas, sal, rainbow tables, almacenamiento de contraseñas |
 | 05 | Cifrado simétrico | AES, modos autenticados, cifrado de disco, datos en reposo |
 | 06 | Cifrado asimétrico y PKI | RSA, Diffie-Hellman, firmas digitales, certificados |
 | 07 | Redes seguras | Wi-Fi (WPA2/WPA3), VPN, SSH, firewalls, DNS seguro |
