@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Vida de un dato personal</title>
+  <desc id="d">Se recoge con autorización, se usa solo para la finalidad, se conserva por un plazo y se elimina. La persona puede consultar, corregir, revocar o suprimir.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="350" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Vida de un dato personal</text>
+  <line x1="221" y1="122" x2="243" y2="122" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="439" y1="122" x2="461" y2="122" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="657" y1="122" x2="679" y2="122" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="450" y1="235" x2="341" y2="164" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="450" y1="235" x2="559" y2="164" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="25" y="80" width="196" height="84" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="123" y="106" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Recoger</text>
+  <text x="123" y="127" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">solo lo necesario</text>
+  <text x="123" y="148" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">con autorización</text>
+  <rect x="243" y="80" width="196" height="84" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="341" y="106" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Usar</text>
+  <text x="341" y="127" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">solo para la</text>
+  <text x="341" y="148" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">finalidad informada</text>
+  <rect x="461" y="80" width="196" height="84" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="559" y="106" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Conservar</text>
+  <text x="559" y="127" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">protegido y</text>
+  <text x="559" y="148" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">con plazo</text>
+  <rect x="679" y="80" width="196" height="84" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="777" y="106" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Eliminar</text>
+  <text x="777" y="127" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">al vencer</text>
+  <text x="777" y="148" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">o al pedirlo</text>
+  <rect x="180" y="235" width="540" height="62" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="450" y="260.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">La persona, en cualquier momento</text>
+  <text x="450" y="281.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">consulta, corrige, revoca, pide supresión</text>
+  <text x="450" y="330" font-size="15" fill="#9aa4af" text-anchor="middle">Excepción: lo que la ley obliga a conservar</text>
+</svg>

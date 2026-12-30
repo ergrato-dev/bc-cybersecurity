@@ -72,6 +72,6 @@ Saber que un sistema ajeno usa una versión vulnerable no autoriza a probarla. S
 
 | ⬅️ Anterior | Inicio | Siguiente ➡️ |
 | :---: | :---: | :---: |
-| Semana 11 (pendiente) | [🏠 Bootcamp](../README.md) | Semana 13 (pendiente) |
+| Semana 11 (pendiente) | [🏠 Bootcamp](../README.md) | [Semana 13](../week-13/README.md) |
 
 <p align="center"><em>Semana 12 de 16 • Vulnerabilidades y cadena de suministro</em></p>
