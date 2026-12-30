@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Cifrado de sobre</title>
+  <desc id="d">La contraseña pasa por Argon2id y produce la KEK, que descifra la DEK, que descifra los datos. Otra ranura guarda la misma DEK cifrada con el código de recuperación. Cambiar una contraseña solo cambia su ranura.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="420" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Cifrado de sobre</text>
+  <line x1="190" y1="118" x2="250" y2="118" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="400" y1="118" x2="460" y2="118" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="630" y1="118" x2="710" y2="118" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="190" y1="268" x2="250" y2="268" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="400" y1="268" x2="460" y2="268" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="630" y1="250" x2="708" y2="150" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="790" y1="151" x2="790" y2="235" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="20" y="85" width="170" height="66" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="105" y="112.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Contraseña</text>
+  <text x="105" y="133.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">principal</text>
+  <rect x="250" y="85" width="150" height="66" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="325" y="112.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">KEK 1</text>
+  <text x="325" y="133.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">vía Argon2id</text>
+  <rect x="460" y="85" width="170" height="66" rx="8" fill="#161b22" stroke="#6e7681" stroke-width="2"/>
+  <text x="545" y="112.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Ranura 1</text>
+  <text x="545" y="133.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">DEK cifrada</text>
+  <rect x="20" y="235" width="170" height="66" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="105" y="262.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Código de</text>
+  <text x="105" y="283.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">recuperación</text>
+  <rect x="250" y="235" width="150" height="66" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="325" y="262.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">KEK 2</text>
+  <text x="325" y="283.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">vía Argon2id</text>
+  <rect x="460" y="235" width="170" height="66" rx="8" fill="#161b22" stroke="#6e7681" stroke-width="2"/>
+  <text x="545" y="262.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Ranura 2</text>
+  <text x="545" y="283.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">DEK cifrada</text>
+  <rect x="710" y="85" width="160" height="66" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="790" y="112.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">DEK</text>
+  <text x="790" y="133.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">32 bytes al azar</text>
+  <rect x="710" y="235" width="160" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="790" y="262.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Datos</text>
+  <text x="790" y="283.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">500 GB cifrados</text>
+  <text x="450" y="355" font-size="15" fill="#e6edf3" text-anchor="middle">Cambiar una contraseña reescribe una ranura de pocos bytes.</text>
+  <text x="450" y="383" font-size="15" fill="#9aa4af" text-anchor="middle">Los datos no se vuelven a cifrar.</text>
+</svg>

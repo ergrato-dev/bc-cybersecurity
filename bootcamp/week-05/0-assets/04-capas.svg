@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 425" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Qué detiene cada nivel de cifrado</title>
+  <desc id="d">Robo del equipo apagado: Disco, Archivo, Campo en la app. Copia del archivo en la nube: Archivo, Campo en la app. Copia completa de la base: Campo en la app. SQL injection: Campo en la app. Malware con la sesión abierta: </desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="425" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Qué detiene cada nivel de cifrado</text>
+  <rect x="365" y="97" width="150" height="38" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="440" y="121" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Protege</text>
+  <rect x="535" y="97" width="150" height="38" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="610" y="121" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Protege</text>
+  <rect x="705" y="97" width="150" height="38" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="780" y="121" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Protege</text>
+  <rect x="365" y="153" width="150" height="38" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="440" y="177" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">No protege</text>
+  <rect x="535" y="153" width="150" height="38" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="610" y="177" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Protege</text>
+  <rect x="705" y="153" width="150" height="38" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="780" y="177" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Protege</text>
+  <rect x="365" y="209" width="150" height="38" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="440" y="233" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">No protege</text>
+  <rect x="535" y="209" width="150" height="38" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="610" y="233" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">No protege</text>
+  <rect x="705" y="209" width="150" height="38" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="780" y="233" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Protege</text>
+  <rect x="365" y="265" width="150" height="38" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="440" y="289" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">No protege</text>
+  <rect x="535" y="265" width="150" height="38" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="610" y="289" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">No protege</text>
+  <rect x="705" y="265" width="150" height="38" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="780" y="289" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Protege</text>
+  <rect x="365" y="321" width="150" height="38" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="440" y="345" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">No protege</text>
+  <rect x="535" y="321" width="150" height="38" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="610" y="345" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">No protege</text>
+  <rect x="705" y="321" width="150" height="38" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="780" y="345" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">No protege</text>
+  <text x="440" y="80" font-size="15" fill="#e6edf3" text-anchor="middle">Disco</text>
+  <text x="610" y="80" font-size="15" fill="#e6edf3" text-anchor="middle">Archivo</text>
+  <text x="780" y="80" font-size="15" fill="#e6edf3" text-anchor="middle">Campo en la app</text>
+  <text x="330" y="120" font-size="15" fill="#e6edf3" text-anchor="end">Robo del equipo apagado</text>
+  <text x="330" y="176" font-size="15" fill="#e6edf3" text-anchor="end">Copia del archivo en la nube</text>
+  <text x="330" y="232" font-size="15" fill="#e6edf3" text-anchor="end">Copia completa de la base</text>
+  <text x="330" y="288" font-size="15" fill="#e6edf3" text-anchor="end">SQL injection</text>
+  <text x="330" y="344" font-size="15" fill="#e6edf3" text-anchor="end">Malware con la sesión abierta</text>
+  <text x="450" y="400" font-size="15" fill="#9aa4af" text-anchor="middle">Son capas: se combinan según la amenaza. Ninguna reemplaza a las demás.</text>
+</svg>

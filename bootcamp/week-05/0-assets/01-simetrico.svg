@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Una clave para cerrar y abrir</title>
+  <desc id="d">Texto claro y clave entran a AES y sale texto cifrado; con la misma clave se descifra. Los fallos reales están en la clave, el modo y el lugar donde se guarda.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="380" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Una clave para cerrar y abrir</text>
+  <line x1="190" y1="123" x2="270" y2="123" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="400" y1="123" x2="480" y2="123" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="650" y1="123" x2="730" y2="123" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="470" y1="255" x2="345" y2="158" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="660" y1="255" x2="790" y2="158" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="30" y="90" width="160" height="66" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="110" y="117.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Texto claro</text>
+  <text x="110" y="138.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">nota: 4.5</text>
+  <rect x="270" y="90" width="130" height="66" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="335" y="117.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Cifrar</text>
+  <text x="335" y="138.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">AES</text>
+  <rect x="480" y="90" width="170" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="565" y="117.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Texto cifrado</text>
+  <text x="565" y="138.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">8f2c 91ab…</text>
+  <rect x="730" y="90" width="140" height="66" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="800" y="117.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Descifrar</text>
+  <text x="800" y="138.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">AES</text>
+  <rect x="470" y="230" width="190" height="66" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="565" y="257.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">La misma clave</text>
+  <text x="565" y="278.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">32 bytes al azar</text>
+  <text x="450" y="335" font-size="15" fill="#e6edf3" text-anchor="middle">El algoritmo es público. Todo depende de la clave:</text>
+  <text x="450" y="360" font-size="15" fill="#9aa4af" text-anchor="middle">cómo se genera, dónde se guarda y con qué modo se usa.</text>
+</svg>

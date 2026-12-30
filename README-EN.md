@@ -16,7 +16,7 @@
 
 ---
 
-> 🚧 **Under construction: 4 of 16 weeks published.** Weeks 01 to 04 are available today; the rest are pending and their syllabus may change.
+> 🚧 **Under construction: 5 of 16 weeks published.** Weeks 01 to 05 are available today; the rest are pending and their syllabus may change.
 
 ## 📋 Description
 
@@ -113,7 +113,7 @@ bootcamp/week-XX/
 | [02](bootcamp/week-02/README.md) | [Account Security](bootcamp/week-02/README.md) | Passwords, password managers, 2FA/MFA, passkeys |
 | [03](bootcamp/week-03/README.md) | [Phishing and Social Engineering](bootcamp/week-03/README.md) | Phishing, pretexting, AI-enabled fraud, incident reporting |
 | [04](bootcamp/week-04/README.md) | [Hashing](bootcamp/week-04/README.md) | Cryptographic hash functions, salting, rainbow tables, password storage |
-| 05 | Symmetric Encryption | AES, authenticated modes, disk encryption, data at rest |
+| [05](bootcamp/week-05/README.md) | [Symmetric Encryption](bootcamp/week-05/README.md) | AES, authenticated modes, disk encryption, data at rest |
 | 06 | Asymmetric Encryption and PKI | RSA, Diffie-Hellman, digital signatures, certificates |
 | 07 | Secure Networks | Wi-Fi (WPA2/WPA3), VPN, SSH, firewalls, secure DNS |
 | 08 | HTTPS/TLS and Post-Quantum Transition | TLS, data in transit, ML-KEM and ML-DSA (FIPS 203 and 204) |

@@ -235,3 +235,6 @@ output/
 
 # Entregas de aprendices dentro del entorno de prácticas
 **/mi-entrega/
+
+# Imágenes que generan los ejercicios
+bootcamp/week-05/2-ejercicios/01-ecb-y-patrones/*.png
