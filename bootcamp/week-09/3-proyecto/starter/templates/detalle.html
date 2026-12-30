@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="es">
+<title>Registro {{ record[0] }}</title>
+<h1>{{ record[1] }}</h1>
+<p>De {{ record[3] }}</p>
+<div>{{ record[2]|safe }}</div>
+{% if session.user == record[3] %}
+<a href="/registros/{{ record[0] }}/eliminar">Eliminar</a>
+{% endif %}
+<a href="/">Volver</a>
+</html>

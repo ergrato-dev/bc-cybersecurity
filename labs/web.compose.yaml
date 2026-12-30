@@ -1,0 +1,40 @@
+# Laboratorio web de las semanas 09 y 10: una terminal con Flask y una base PostgreSQL.
+# Uso, desde la raíz del repositorio:
+#   docker compose -f labs/web.compose.yaml run --rm --service-ports web
+#   docker compose -f labs/web.compose.yaml down --volumes
+name: bc-cybersecurity-web
+
+services:
+  web:
+    build:
+      context: .
+      args:
+        LAB_UID: "${LAB_UID:-1000}"
+    image: bc-cybersecurity-lab:1.2.0
+    user: "${LAB_UID:-1000}:${LAB_GID:-1000}"
+    working_dir: /work
+    volumes:
+      - ../bootcamp:/work
+    environment:
+      DATABASE_URL: postgresql://postgres:solo-laboratorio@db/postgres
+    # Solo tu equipo llega a estas aplicaciones, que son vulnerables a propósito.
+    ports:
+      - "127.0.0.1:5000:5000"
+      - "127.0.0.1:5001:5001"
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    depends_on:
+      db: {condition: service_healthy}
+    stdin_open: true
+    tty: true
+  db:
+    image: postgres:18.7-alpine3.24
+    environment:
+      # Clave de práctica: la base no publica puertos y sus datos son inventados.
+      POSTGRES_PASSWORD: solo-laboratorio
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres"]
+      interval: 1s
+      timeout: 3s
+      retries: 60

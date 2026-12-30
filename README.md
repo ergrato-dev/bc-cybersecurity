@@ -16,7 +16,7 @@
 
 ---
 
-> 🚧 **En construcción: 8 de 16 semanas publicadas.** Hoy están disponibles las semanas 01 a 08; el resto está pendiente y su temario puede cambiar.
+> 🚧 **En construcción: 9 de 16 semanas publicadas.** Hoy están disponibles las semanas 01 a 09; el resto está pendiente y su temario puede cambiar.
 
 ## 📋 Descripción
 
@@ -117,7 +117,7 @@ bootcamp/week-XX/
 | [06](bootcamp/week-06/README.md) | [Cifrado asimétrico y PKI](bootcamp/week-06/README.md) | RSA, Diffie-Hellman, firmas digitales, certificados |
 | [07](bootcamp/week-07/README.md) | [Redes seguras](bootcamp/week-07/README.md) | Wi-Fi (WPA2/WPA3), VPN, SSH, firewalls, DNS seguro |
 | [08](bootcamp/week-08/README.md) | [HTTPS/TLS y transición poscuántica](bootcamp/week-08/README.md) | TLS, datos en tránsito, ML-KEM y ML-DSA (FIPS 203 y 204) |
-| 09 | Seguridad de software I | SQL injection, XSS, CSRF: detección y mitigación |
+| [09](bootcamp/week-09/README.md) | [Seguridad de software I](bootcamp/week-09/README.md) | SQL injection, XSS, CSRF: detección y mitigación |
 | 10 | Seguridad de software II | OWASP Top 10:2025, control de acceso, APIs |
 | 11 | Seguridad de sistemas | Malware, DDoS, buffer overflow, reverse engineering básico, hardening |
 | 12 | Vulnerabilidades y cadena de suministro | CVE/CVSS, priorización, dependencias, SBOM |

@@ -11,7 +11,7 @@ x-base: &base
     context: .
     args:
       LAB_UID: "${LAB_UID:-1000}"
-  image: bc-cybersecurity-lab:1.1.0
+  image: bc-cybersecurity-lab:1.2.0
   volumes:
     - ../bootcamp:/work
   cap_drop: [ALL]

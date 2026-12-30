@@ -7,7 +7,7 @@ services:
       context: .
       args:
         LAB_UID: "${LAB_UID:-1000}"
-    image: bc-cybersecurity-lab:1.1.0
+    image: bc-cybersecurity-lab:1.2.0
     user: "${LAB_UID:-1000}:${LAB_GID:-1000}"
     working_dir: /work
     volumes:

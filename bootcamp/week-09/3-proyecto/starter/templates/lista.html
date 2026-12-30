@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<title>{{ heading }}</title>
+<h1>{{ heading }}</h1>
+<nav><a href="/">Públicos</a> <a href="/mis-registros">Míos</a></nav>
+<form action="/"><input name="q" value={{ q }} aria-label="Buscar"><button>Buscar</button></form>
+<ul>
+{% for id, title, author in rows %}
+  <li><a href="/registros/{{ id }}">{{ title }}</a> de {{ author }}</li>
+{% endfor %}
+</ul>
+{% if session.user %}
+<form action="/registros" method="post">
+  <input name="titulo" aria-label="Título"><textarea name="detalle" aria-label="Detalle"></textarea>
+  <button>Crear</button>
+</form>
+{% else %}
+<form action="/entrar" method="post">
+  <input name="usuario" aria-label="Usuario"><input name="clave" type="password" aria-label="Clave">
+  <button>Entrar</button>
+</form>
+{% endif %}
+</html>

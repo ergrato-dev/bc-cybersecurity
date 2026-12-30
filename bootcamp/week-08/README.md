@@ -71,6 +71,6 @@ Espía solo tus propias conexiones, dentro del contenedor. Consultar un sitio p�
 
 | ⬅️ Anterior | Inicio | Siguiente ➡️ |
 | :---: | :---: | :---: |
-| [Semana 07](../week-07/README.md) | [🏠 Bootcamp](../README.md) | Semana 09 (pendiente) |
+| [Semana 07](../week-07/README.md) | [🏠 Bootcamp](../README.md) | [Semana 09](../week-09/README.md) |
 
 <p align="center"><em>Semana 8 de 16 • HTTPS/TLS y transición poscuántica</em></p>

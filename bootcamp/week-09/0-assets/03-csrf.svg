@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Tu cookie, la intención de otro</title>
+  <desc id="d">La persona tiene sesión en el banco, visita un sitio malicioso, y el navegador envía al banco una petición con la cookie.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="380" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Tu cookie, la intención de otro</text>
+  <line x1="230" y1="200" x2="640" y2="262" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="640" y1="285" x2="230" y2="215" stroke="#9aa4af" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#f)"/>
+  <line x1="230" y1="160" x2="640" y2="113" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="30" y="140" width="200" height="80" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="130" y="164" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Tu navegador</text>
+  <text x="130" y="185" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">guarda la cookie</text>
+  <text x="130" y="206" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">del banco</text>
+  <rect x="640" y="80" width="230" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="755" y="107.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Banco</text>
+  <text x="755" y="128.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">ve una sesión válida</text>
+  <rect x="640" y="235" width="230" height="66" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="755" y="262.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Sitio malicioso</text>
+  <text x="755" y="283.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">formulario oculto</text>
+  <text x="430" y="118" font-size="15" fill="#f85149" text-anchor="middle">3. transferir + cookie</text>
+  <text x="470" y="215" font-size="15" fill="#9aa4af" text-anchor="middle">1. visitas</text>
+  <text x="390" y="285" font-size="15" fill="#9aa4af" text-anchor="middle">2. página preparada</text>
+  <text x="450" y="345" font-size="15" fill="#9aa4af" text-anchor="middle">El banco no puede saber quién quiso enviarla. Por eso pide un token.</text>
+</svg>

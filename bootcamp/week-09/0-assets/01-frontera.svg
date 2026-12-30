@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Cuando un dato se vuelve instrucción</title>
+  <desc id="d">Con texto pegado, la base recibe una sola cadena y no distingue el dato. Con parámetros, instrucción y dato viajan separados.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="400" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Cuando un dato se vuelve instrucción</text>
+  <line x1="260" y1="128" x2="335" y2="128" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="565" y1="128" x2="640" y2="128" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="260" y1="278" x2="335" y2="278" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="565" y1="278" x2="640" y2="278" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="30" y="95" width="230" height="66" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="145" y="122.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">' OR '1'='1</text>
+  <text x="145" y="143.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">lo que escribe el visitante</text>
+  <rect x="335" y="95" width="230" height="66" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="450" y="122.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Texto pegado</text>
+  <text x="450" y="143.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">una sola cadena</text>
+  <rect x="640" y="95" width="230" height="66" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="755" y="122.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">La base obedece</text>
+  <text x="755" y="143.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">devuelve todo</text>
+  <rect x="30" y="245" width="230" height="66" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="145" y="272.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">' OR '1'='1</text>
+  <text x="145" y="293.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">el mismo texto</text>
+  <rect x="335" y="245" width="230" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="450" y="272.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Parámetro</text>
+  <text x="450" y="293.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">instrucción + dato</text>
+  <rect x="640" y="245" width="230" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="755" y="272.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">La base busca</text>
+  <text x="755" y="293.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">ese nombre extraño</text>
+  <text x="450" y="75" font-size="15" fill="#f85149" text-anchor="middle">Sin parámetros</text>
+  <text x="450" y="225" font-size="15" fill="#3fb950" text-anchor="middle">Con parámetros</text>
+  <text x="450" y="360" font-size="15" fill="#9aa4af" text-anchor="middle">No hace falta reconocer textos peligrosos: ninguno se interpreta</text>
+</svg>
