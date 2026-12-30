@@ -6,9 +6,9 @@ Este es un **Bootcamp de Cybersecurity** estructurado para llevar a estudiantes 
 
 ### 📊 Datos del Bootcamp
 
-- **Duración**: 8 semanas (2 meses)
-- **Dedicación semanal**: 6 horas
-- **Total de horas**: ~48 horas
+- **Duración**: 16 semanas
+- **Dedicación semanal**: 10 horas
+- **Total de horas**: 160 horas
 - **Nivel de salida**: Analista de Seguridad Junior / Usuario Avanzado en Ciberseguridad
 - **Enfoque**: Seguridad práctica y conceptual
 - **Stack**: Linux, herramientas de seguridad, Python para scripting básico
@@ -36,44 +36,45 @@ Al finalizar el bootcamp, los estudiantes serán capaces de:
 
 ### Distribución por Etapas
 
-#### **Fundamentos (Semanas 1-2)** - 12 horas
+#### **Fundamentos (Semanas 1-3)** - 30 horas
 
-- Introducción a la ciberseguridad y triada CIA
-- Threat modeling y análisis de riesgos
-- Securing Accounts: autenticación, contraseñas, 2FA/MFA
-- Phishing, social engineering, password managers
+- **01 Introducción y fundamentos**: Triada CIA, threat modeling, análisis de riesgos
+- **02 Seguridad de cuentas**: Contraseñas, gestores de contraseñas, 2FA/MFA, passkeys
+- **03 Phishing e ingeniería social**: Phishing, pretexting, fraude con IA, reporte de incidentes
 
-#### **Criptografía y Datos (Semanas 3-4)** - 12 horas
+#### **Criptografía (Semanas 4-6)** - 30 horas
 
-- Hashing y funciones hash criptográficas
-- Criptografía simétrica (AES, cifrado de disco)
-- Criptografía asimétrica (RSA, Diffie-Hellman)
-- Firmas digitales, certificados, PKI
-- Cifrado en tránsito y en reposo
+- **04 Hashing**: Funciones hash criptográficas, sal, rainbow tables, almacenamiento de contraseñas
+- **05 Cifrado simétrico**: AES, modos autenticados, cifrado de disco, datos en reposo
+- **06 Cifrado asimétrico y PKI**: RSA, Diffie-Hellman, firmas digitales, certificados
 
-#### **Sistemas y Redes (Semana 5)** - 6 horas
+#### **Redes (Semanas 7-8)** - 20 horas
 
-- Seguridad en redes Wi-Fi (WPA2/WPA3)
-- HTTPS, TLS, certificados
-- VPN, SSH, firewalls
-- Malware: virus, worms, ransomware, botnets
-- DDoS y protección contra ataques
+- **07 Redes seguras**: Wi-Fi (WPA2/WPA3), VPN, SSH, firewalls, DNS seguro
+- **08 HTTPS/TLS y transición poscuántica**: TLS, datos en tránsito, ML-KEM y ML-DSA (FIPS 203 y 204)
 
-#### **Seguridad de Software (Semanas 6-7)** - 12 horas
+#### **Software (Semanas 9-10)** - 20 horas
 
-- Inyecciones: SQL Injection, XSS, CSRF
-- OWASP Top 10
-- Buffer overflow y vulnerabilidades de memoria
-- CVE, CVSS, gestión de vulnerabilidades
-- Reverse engineering básico
-- Privacidad: tracking, cookies, fingerprinting
-- DNS seguro, ToR, anonimato
+- **09 Seguridad de software I**: SQL injection, XSS, CSRF: detección y mitigación
+- **10 Seguridad de software II**: OWASP Top 10:2025, control de acceso, APIs
 
-#### **Proyecto Final y CTF (Semana 8)** - 6 horas
+#### **Sistemas y vulnerabilidades (Semanas 11-12)** - 20 horas
 
-- Proyecto integrador de seguridad
-- Capture The Flag (CTF) práctico
-- Presentación y defensa del proyecto
+- **11 Seguridad de sistemas**: Malware, DDoS, buffer overflow, reverse engineering básico, hardening
+- **12 Vulnerabilidades y cadena de suministro**: CVE/CVSS, priorización, dependencias, SBOM
+
+#### **Privacidad y respuesta (Semanas 13-14)** - 20 horas
+
+- **13 Privacidad**: Tracking, cookies, fingerprinting, Tor, Ley 1581 de 2012 (Colombia)
+- **14 Detección y respuesta a incidentes**: Registros, alertas, contención, recuperación, lecciones aprendidas
+
+#### **Entornos modernos (Semana 15)** - 10 horas
+
+- **15 Contenedores, nube y LLM**: Aislamiento, permisos, secretos, OWASP Top 10 for LLM Applications 2025
+
+#### **Proyecto final y CTF (Semana 16)** - 10 horas
+
+- **16 Proyecto final y CTF**: Proyecto integrador, pentesting básico, Capture The Flag, sustentación
 
 ---
 
@@ -90,8 +91,7 @@ bootcamp/week-XX/
 ├── 2-ejercicios/             # Ejercicios guiados paso a paso
 ├── 3-proyecto/               # Proyecto semanal integrador
 │   ├── README.md             # Instrucciones del proyecto
-│   ├── starter/              # Código/archivos iniciales para el estudiante
-│   └── solution/             # ⚠️ OCULTA - Solo para instructores
+│   └── starter/              # Código/archivos iniciales para el estudiante
 ├── 4-recursos/               # Recursos adicionales
 │   ├── ebooks-free/          # Libros electrónicos gratuitos
 │   ├── videografia/          # Videos y tutoriales recomendados
@@ -153,7 +153,7 @@ hashcat -m 0 -a 0 hash.txt wordlist.txt
 - Proyecto integrador que consolida lo aprendido
 - README.md con instrucciones claras
 - Archivos iniciales en `starter/`
-- Carpeta `solution/` oculta (en `.gitignore`) solo para instructores
+- Sin carpeta `solution/`: este repositorio no lleva soluciones
 - Criterios de evaluación específicos
 
 ### 4. **Recursos** (4-recursos/)
@@ -216,6 +216,8 @@ nmap target.com
 
 ### Entornos Recomendados
 
+> La carpeta `labs/` está planificada y aún no existe. No la enlaces ni la menciones en los pasos para aprendices hasta crearla.
+
 ```
 labs/
 ├── docker-compose.yml        # Orquestación de servicios vulnerables
@@ -254,7 +256,7 @@ Debe incluir:
 3. **📚 Requisitos previos**
 4. **🗂️ Estructura de la semana**
 5. **📝 Contenidos** (con enlaces a teoría/ejercicios)
-6. **⏱️ Distribución del tiempo** (6 horas)
+6. **⏱️ Distribución del tiempo** (10 horas)
 7. **📌 Entregables**
 8. **🔗 Navegación** (anterior/siguiente semana)
 
@@ -440,7 +442,7 @@ Add hands-on exercise covering:
 This enables students to understand password security weaknesses.
 
 # ✅ CORRECTO - Fix con contexto
-fix(week-03): correct AES key size in encryption example
+fix(week-05): correct AES key size in encryption example
 
 The example used 128-bit key but documentation stated 256-bit.
 Now both match and follow best practices.
@@ -448,13 +450,13 @@ Now both match and follow best practices.
 Closes #15
 
 # ✅ CORRECTO - Security con impacto
-security(week-05): update TLS configuration examples
+security(week-08): update TLS configuration examples
 
 BREAKING CHANGE: Removed TLS 1.0 and 1.1 examples.
 Only TLS 1.2+ configurations are now shown.
 
 # ✅ CORRECTO - Docs simple
-docs(week-03): add cryptography theory diagrams
+docs(week-04): add cryptography theory diagrams
 
 # ❌ INCORRECTO - Vago, sin contexto
 fix: bug
@@ -486,11 +488,11 @@ feat(week-01): add all theory files for CIA triad and threat modeling and authen
 - **Case Studies**: Análisis de brechas de seguridad reales
 - **Red Team vs Blue Team**: Ejercicios de ataque y defensa
 
-### Distribución del Tiempo (6h/semana)
+### Distribución del Tiempo (10h/semana)
 
-- **Teoría**: 1.5-2 horas
-- **Labs/Ejercicios**: 2.5-3 horas
-- **Proyecto**: 1.5-2 horas
+- **Teoría**: 3 horas
+- **Labs/Ejercicios**: 3.5 horas
+- **Proyecto**: 3.5 horas
 
 ---
 
@@ -539,7 +541,7 @@ Cuando trabajes en este proyecto:
 #!/usr/bin/env python3
 """
 Script de ejemplo: Generador de hashes seguros
-Semana 03 - Criptografía
+Semana 04 - Hashing
 """
 import hashlib
 import secrets

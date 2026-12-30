@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License MIT"></a>
-  <a href="#"><img src="https://img.shields.io/badge/weeks-8-yellow.svg" alt="8 Weeks"></a>
-  <a href="#"><img src="https://img.shields.io/badge/hours-48-orange.svg" alt="48 Hours"></a>
+  <a href="#"><img src="https://img.shields.io/badge/weeks-16-yellow.svg" alt="16 Weeks"></a>
+  <a href="#"><img src="https://img.shields.io/badge/hours-160-orange.svg" alt="160 Hours"></a>
   <a href="#"><img src="https://img.shields.io/badge/CS50-Cybersecurity-00A67E?logo=harvard&logoColor=white" alt="CS50 Cybersecurity"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square" alt="PRs Welcome"></a>
 </p>
@@ -16,11 +16,11 @@
 
 ---
 
-> 🚧 **Under construction: 1 of 8 weeks published.** Week 01 is available today; the rest are pending and their syllabus may change.
+> 🚧 **Under construction: 1 of 16 weeks published.** Week 01 is available today; the rest are pending and their syllabus may change.
 
 ## 📋 Description
 
-Intensive **8-week (2 months)** bootcamp focused on **Cybersecurity** from fundamentals to intermediate level. Based on **Harvard's CS50 Cybersecurity** content, designed to train ethical professionals capable of protecting systems, data, and networks.
+Intensive **16-week** bootcamp (10 hours per week, 160 hours in total) focused on **Cybersecurity** from fundamentals to intermediate level. Based on **Harvard's CS50 Cybersecurity** content, designed to train ethical professionals capable of protecting systems, data, and networks.
 
 ### 🎯 Objectives
 
@@ -29,7 +29,7 @@ Upon completing the bootcamp, students will be able to:
 - ✅ Understand the CIA triad (Confidentiality, Integrity, Availability)
 - ✅ Secure accounts with robust authentication and MFA
 - ✅ Understand symmetric and asymmetric cryptography
-- ✅ Identify and mitigate common vulnerabilities (OWASP Top 10)
+- ✅ Identify and mitigate common vulnerabilities (OWASP Top 10:2025)
 - ✅ Configure secure networks (Wi-Fi, VPN, firewalls)
 - ✅ Recognize and prevent social engineering and phishing attacks
 - ✅ Protect personal and corporate privacy
@@ -42,6 +42,14 @@ Upon completing the bootcamp, students will be able to:
 > **Learn to defend before attacking** - Ethics and legality from day 1.
 
 Cybersecurity is one of the most in-demand and critical fields in technology. This bootcamp teaches both attacker and defender perspectives, always in controlled environments with emphasis on professional ethics. Students will learn tools and techniques used in the real industry.
+
+### 🧭 Relationship with Ethical Hacking
+
+This bootcamp covers **defense**: preventing, detecting, mitigating and responding. The [Ethical Hacking Bootcamp](https://github.com/ergrato-dev/bc-hacking-etico) (in Spanish) covers **authorized attacks** in a lab and how to report them.
+
+- **Suggested order**: this one first, then Ethical Hacking. It is a recommendation, not a requirement.
+- **Shared topics**: OWASP Top 10, CVE/CVSS, APIs, containers, cloud and LLMs appear in both. Here you study them to mitigate and prioritize; there, to exploit them in a lab and report them.
+- **Pentesting and CTF**: this bootcamp introduces them; Ethical Hacking goes deeper.
 
 ---
 
@@ -63,15 +71,18 @@ This material was developed with the assistance of generative AI. The bootcamp a
 
 ## 🗓️ Bootcamp Structure
 
-|         Stage          | Weeks | Hours | Main Topics                                          |
-| :--------------------: | :---: | :---: | ---------------------------------------------------- |
-|    **Fundamentals**    |  1-2  |  12h  | CIA triad, threat modeling, authentication, phishing |
-| **Cryptography/Data**  |  3-4  |  12h  | Hashing, symmetric/asymmetric encryption, PKI        |
-| **Systems & Networks** |   5   |  6h   | Wi-Fi, HTTPS/TLS, VPN, firewalls, malware            |
-| **Software Security**  |  6-7  |  12h  | SQL injection, XSS, OWASP Top 10, privacy            |
-| **Final Project/CTF**  |   8   |  6h   | Capstone project, Capture The Flag                   |
+| Stage | Weeks | Hours | Main topics |
+| --- | --- | --- | --- |
+| **Fundamentals** | 1-3 | 30h | CIA triad, threat modeling, accounts, phishing |
+| **Cryptography** | 4-6 | 30h | Hashing, symmetric and asymmetric encryption, PKI |
+| **Networks** | 7-8 | 20h | Wi-Fi, VPN, SSH, firewalls, TLS, post-quantum transition |
+| **Software** | 9-10 | 20h | SQL injection, XSS, CSRF, OWASP Top 10:2025, APIs |
+| **Systems and Vulnerabilities** | 11-12 | 20h | Malware, hardening, CVE/CVSS, supply chain |
+| **Privacy and Response** | 13-14 | 20h | Personal data, logs, incident response |
+| **Modern Environments** | 15 | 10h | Containers, cloud, LLM applications |
+| **Final Project and CTF** | 16 | 10h | Capstone project, Capture The Flag |
 
-**Total: 8 weeks** | **48 hours** of intensive training
+**Total: 16 weeks** | **160 hours** of intensive training
 
 ---
 
@@ -96,16 +107,26 @@ bootcamp/week-XX/
 
 ### 📅 Weekly Detail
 
-|  Week  | Topic                          | Main Content                                                     |
-| :----: | ------------------------------ | ---------------------------------------------------------------- |
-| **01** | Introduction & Fundamentals    | CIA triad, threat modeling, risk analysis                        |
-| **02** | Securing Accounts              | Authentication, passwords, 2FA/MFA, phishing, social engineering |
-| **03** | Securing Data I                | Hashing, cryptographic hash functions, rainbow tables            |
-| **04** | Securing Data II               | Asymmetric cryptography, RSA, Diffie-Hellman, digital signatures |
-| **05** | Securing Systems               | Wi-Fi, HTTPS/TLS, VPN, SSH, firewalls, malware, DDoS             |
-| **06** | Securing Software I            | SQL Injection, XSS, CSRF, OWASP Top 10                           |
-| **07** | Securing Software II + Privacy | Buffer overflow, CVE/CVSS, tracking, cookies, ToR                |
-| **08** | Final Project + CTF            | Capstone project, practical Capture The Flag                     |
+| Week | Topic | Main content |
+| --- | --- | --- |
+| [01](bootcamp/week-01/README.md) | [Introduction and Fundamentals](bootcamp/week-01/README.md) | CIA triad, threat modeling, risk analysis |
+| 02 | Account Security | Passwords, password managers, 2FA/MFA, passkeys |
+| 03 | Phishing and Social Engineering | Phishing, pretexting, AI-enabled fraud, incident reporting |
+| 04 | Hashing | Cryptographic hash functions, salting, rainbow tables, password storage |
+| 05 | Symmetric Encryption | AES, authenticated modes, disk encryption, data at rest |
+| 06 | Asymmetric Encryption and PKI | RSA, Diffie-Hellman, digital signatures, certificates |
+| 07 | Secure Networks | Wi-Fi (WPA2/WPA3), VPN, SSH, firewalls, secure DNS |
+| 08 | HTTPS/TLS and Post-Quantum Transition | TLS, data in transit, ML-KEM and ML-DSA (FIPS 203 and 204) |
+| 09 | Software Security I | SQL injection, XSS, CSRF: detection and mitigation |
+| 10 | Software Security II | OWASP Top 10:2025, access control, APIs |
+| 11 | System Security | Malware, DDoS, buffer overflow, basic reverse engineering, hardening |
+| 12 | Vulnerabilities and Supply Chain | CVE/CVSS, prioritization, dependencies, SBOM |
+| 13 | Privacy | Tracking, cookies, fingerprinting, Tor, Colombian Law 1581 of 2012 |
+| 14 | Incident Detection and Response | Logs, alerts, containment, recovery, lessons learned |
+| 15 | Containers, Cloud and LLMs | Isolation, permissions, secrets, OWASP Top 10 for LLM Applications 2025 |
+| 16 | Final Project and CTF | Capstone project, basic pentesting, Capture The Flag, presentation |
+
+Progress index: [bootcamp/README.md](bootcamp/README.md) (in Spanish).
 
 ### 🔑 Key Components
 
@@ -149,28 +170,17 @@ bootcamp/week-XX/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-user/bc-cybersecurity.git
+git clone https://github.com/ergrato-dev/bc-cybersecurity.git
 cd bc-cybersecurity
 ```
 
-### 2. Set Up Lab Environment
-
-```bash
-# Start practice environments
-cd labs
-docker compose up -d
-
-# Verify services
-docker compose ps
-```
-
-### 3. Navigate to Current Week
+### 2. Navigate to Current Week
 
 ```bash
 cd bootcamp/week-01
 ```
 
-### 4. Follow Instructions
+### 3. Follow Instructions
 
 Each week contains a `README.md` with detailed instructions.
 
@@ -186,11 +196,11 @@ Each week contains a `README.md` with detailed instructions.
 - 📰 **Case Studies**: Analysis of real security breaches
 - ⚔️ **Red Team vs Blue Team**: Attack and defense exercises
 
-### Time Distribution (6h/week)
+### Time Distribution (10h/week)
 
-- **Theory**: 1.5-2 hours
-- **Labs/Exercises**: 2.5-3 hours
-- **Project**: 1.5-2 hours
+- **Theory**: 3 hours
+- **Labs/Exercises**: 3.5 hours
+- **Project**: 3.5 hours
 
 ### Assessment
 
@@ -231,8 +241,8 @@ Contributions are welcome! This is an open-source educational project.
 
 ## 📞 Support
 
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/your-user/bc-cybersecurity/discussions)
-- 🐛 **Issues**: [GitHub Issues](https://github.com/your-user/bc-cybersecurity/issues)
+- 💬 **Discussions**: [GitHub Discussions](https://github.com/ergrato-dev/bc-cybersecurity/discussions)
+- 🐛 **Issues**: [GitHub Issues](https://github.com/ergrato-dev/bc-cybersecurity/issues)
 
 ---
 
@@ -271,7 +281,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 <p align="center">
   <a href="bootcamp/week-01">Start Week 1</a> •
   <a href="_docs">View Documentation</a> •
-  <a href="https://github.com/your-user/bc-cybersecurity/issues">Report Issue</a> •
+  <a href="https://github.com/ergrato-dev/bc-cybersecurity/issues">Report Issue</a> •
   <a href="CONTRIBUTING.md">Contribute</a>
 </p>
 

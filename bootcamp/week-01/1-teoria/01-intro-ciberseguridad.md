@@ -258,11 +258,6 @@ La **ciberseguridad** es la práctica de proteger sistemas, redes, programas y d
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
 - [CS50 Cybersecurity - Lecture 0](https://cs50.harvard.edu/cybersecurity/)
 
-### Videos
-
-- CS50 Cybersecurity - Introduction
-- History of Computer Viruses (YouTube)
-
 ---
 
 ## 🔗 Navegación

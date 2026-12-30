@@ -1,0 +1,26 @@
+# 🗓️ Índice de semanas
+
+16 semanas de 10 horas (160 horas). Publicadas: 1 de 16.
+
+| Semana | Tema | Estado |
+| --- | --- | --- |
+| [01](week-01/README.md) | [Introducción y fundamentos](week-01/README.md) | ✅ |
+| 02 | Seguridad de cuentas | 🚧 |
+| 03 | Phishing e ingeniería social | 🚧 |
+| 04 | Hashing | 🚧 |
+| 05 | Cifrado simétrico | 🚧 |
+| 06 | Cifrado asimétrico y PKI | 🚧 |
+| 07 | Redes seguras | 🚧 |
+| 08 | HTTPS/TLS y transición poscuántica | 🚧 |
+| 09 | Seguridad de software I | 🚧 |
+| 10 | Seguridad de software II | 🚧 |
+| 11 | Seguridad de sistemas | 🚧 |
+| 12 | Vulnerabilidades y cadena de suministro | 🚧 |
+| 13 | Privacidad | 🚧 |
+| 14 | Detección y respuesta a incidentes | 🚧 |
+| 15 | Contenedores, nube y LLM | 🚧 |
+| 16 | Proyecto final y CTF | 🚧 |
+
+✅ Publicada · 🚧 Pendiente. El temario de las semanas pendientes puede cambiar.
+
+[← Volver al README del bootcamp](../README.md)

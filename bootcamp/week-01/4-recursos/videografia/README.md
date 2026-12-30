@@ -1,37 +1,29 @@
-# 🎬 Videografía - Semana 01
+# 🎬 Videografía y documentación - Semana 01
 
 ## Fundamentos de Ciberseguridad
 
-### CS50 Cybersecurity (Harvard)
+> No hay videos enlazados: los anteriores tenían más de un año de publicados o ya no estaban disponibles. En su lugar, usa esta documentación oficial, consultada el 2026-12-30.
 
-| Video                              | Duración | Tema                               | Enlace                                                                                       |
-| ---------------------------------- | -------- | ---------------------------------- | -------------------------------------------------------------------------------------------- |
-| **Lecture 0 - Securing Accounts**  | ~2h      | Passwords, MFA, Social Engineering | [YouTube](https://www.youtube.com/watch?v=NMAkvCVnDzo)                                       |
-| **CS50 Cybersecurity Full Course** | ~12h     | Curso completo                     | [YouTube Playlist](https://www.youtube.com/playlist?list=PLhQjrBD2T383Cqo5I1oRrbC1EKRAKGKUE) |
+### Curso base
 
-### Triada CIA y Fundamentos
+- [CS50's Introduction to Cybersecurity (Harvard)](https://cs50.harvard.edu/cybersecurity/): página oficial del curso.
 
-| Video                           | Canal            | Duración | Enlace                                                 |
-| ------------------------------- | ---------------- | -------- | ------------------------------------------------------ |
-| **CIA Triad Explained**         | Professor Messer | 5 min    | [YouTube](https://www.youtube.com/watch?v=SBcDGb9l6yo) |
-| **What is the CIA Triad?**      | IBM Technology   | 8 min    | [YouTube](https://www.youtube.com/watch?v=6vMBe1xIjkY) |
-| **Cybersecurity for Beginners** | NetworkChuck     | 15 min   | [YouTube](https://www.youtube.com/watch?v=inWWhr5tnEA) |
+### Triada CIA y fundamentos
 
-### Threat Modeling
+- [Definición de confidencialidad (NIST)](https://csrc.nist.gov/glossary/term/confidentiality): glosario oficial; también define integridad y disponibilidad.
+- [Cybersecurity Framework (NIST)](https://www.nist.gov/cyberframework): marco para gestionar riesgos.
 
-| Video                            | Canal              | Duración | Enlace                                                 |
-| -------------------------------- | ------------------ | -------- | ------------------------------------------------------ |
-| **Threat Modeling in 5 Minutes** | OWASP              | 5 min    | [YouTube](https://www.youtube.com/watch?v=GqmQg-cszw4) |
-| **STRIDE Threat Modeling**       | Microsoft Security | 12 min   | [YouTube](https://www.youtube.com/watch?v=PwXXicQrpyU) |
-| **How to Threat Model**          | Adam Shostack      | 45 min   | [YouTube](https://www.youtube.com/watch?v=VbW-X0j35gw) |
+### Threat modeling
 
-### Threat Actors y Kill Chain
+- [Threat Modeling Cheat Sheet (OWASP)](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html)
+- [Amenazas STRIDE (Microsoft)](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats)
+- [Threat Modeling Manifesto](https://www.threatmodelingmanifesto.org/)
 
-| Video                          | Canal                   | Duración | Enlace                                                 |
-| ------------------------------ | ----------------------- | -------- | ------------------------------------------------------ |
-| **Types of Hackers Explained** | Cybrary                 | 10 min   | [YouTube](https://www.youtube.com/watch?v=fLJA8JDGp0I) |
-| **Cyber Kill Chain Explained** | Lockheed Martin         | 3 min    | [YouTube](https://www.youtube.com/watch?v=II91fiUax2g) |
-| **APT Groups Explained**       | The PC Security Channel | 15 min   | [YouTube](https://www.youtube.com/watch?v=X0Nun0JjQ_Y) |
+### Actores y kill chain
+
+- [Grupos de amenazas (MITRE ATT&CK)](https://attack.mitre.org/groups/)
+- [Cyber Kill Chain (Lockheed Martin)](https://www.lockheedmartin.com/en-us/capabilities/cyber/cyber-kill-chain.html)
+- [Panorama de amenazas (ENISA)](https://www.enisa.europa.eu/topics/cyber-threats)
 
 ---
 

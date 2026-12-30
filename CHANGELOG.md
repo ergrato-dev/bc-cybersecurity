@@ -17,7 +17,9 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ### Changed
 
-- N/A
+- Temario rediseñado: de 8 semanas x 6 h a 16 semanas x 10 h, sin retirar temas
+- Delimitación del alcance frente a Bootcamp Hacking Ético
+- Videografía de la semana 01 sustituida por documentación oficial
 
 ### Deprecated
 

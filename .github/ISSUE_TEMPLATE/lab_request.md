@@ -52,11 +52,14 @@ services:
 
 ¿En qué semana del bootcamp encaja este lab?
 
-- [ ] Week 01-02: Securing Accounts
-- [ ] Week 03-04: Securing Data (Criptografía)
-- [ ] Week 05: Securing Systems (Redes)
-- [ ] Week 06-07: Securing Software (Vulnerabilidades)
-- [ ] Week 08: CTF / Proyecto Final
+- [ ] Week 01-03: Fundamentos
+- [ ] Week 04-06: Criptografía
+- [ ] Week 07-08: Redes
+- [ ] Week 09-10: Software
+- [ ] Week 11-12: Sistemas y vulnerabilidades
+- [ ] Week 13-14: Privacidad y respuesta
+- [ ] Week 15: Entornos modernos
+- [ ] Week 16: Proyecto final y CTF
 
 ## ⏱️ Tiempo Estimado
 

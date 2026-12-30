@@ -23,7 +23,7 @@ En este proyecto integrador aplicarás todos los conceptos aprendidos durante la
 
 ## ⏱️ Tiempo Estimado
 
-1.5 - 2 horas
+3.5 horas
 
 ---
 

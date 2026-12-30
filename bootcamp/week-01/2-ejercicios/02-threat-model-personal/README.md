@@ -18,7 +18,7 @@ En este ejercicio crearás un threat model completo de tu vida digital personal.
 
 ---
 
-## Paso 1: Inventario de Activos Digitales (15 min)
+## Paso 1: Inventario de Activos Digitales (30 min)
 
 Completa el siguiente inventario de tus activos digitales:
 
@@ -52,7 +52,7 @@ Completa el siguiente inventario de tus activos digitales:
 
 ---
 
-## Paso 2: Diagrama de tu Ecosistema Digital (10 min)
+## Paso 2: Diagrama de tu Ecosistema Digital (20 min)
 
 Dibuja (o describe) cómo están conectados tus activos:
 
@@ -94,7 +94,7 @@ Ejemplo:
 
 ---
 
-## Paso 3: Análisis STRIDE de tu Cuenta Principal (20 min)
+## Paso 3: Análisis STRIDE de tu Cuenta Principal (35 min)
 
 Selecciona tu cuenta más crítica (probablemente tu email principal) y aplica STRIDE:
 
@@ -111,7 +111,7 @@ Selecciona tu cuenta más crítica (probablemente tu email principal) y aplica S
 
 ---
 
-## Paso 4: Matriz de Riesgos (10 min)
+## Paso 4: Matriz de Riesgos (20 min)
 
 Basándote en tu análisis, ubica tus principales amenazas en la matriz:
 

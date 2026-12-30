@@ -37,11 +37,14 @@ Describe cómo te imaginas que funcionaría esta mejora.
 
 ¿En qué semana encajaría mejor este contenido?
 
-- [ ] Week 01-02: Fundamentos
-- [ ] Week 03-04: Criptografía
-- [ ] Week 05: Redes
-- [ ] Week 06-07: Software/Vulnerabilidades
-- [ ] Week 08: Proyecto Final/CTF
+- [ ] Week 01-03: Fundamentos
+- [ ] Week 04-06: Criptografía
+- [ ] Week 07-08: Redes
+- [ ] Week 09-10: Software
+- [ ] Week 11-12: Sistemas y vulnerabilidades
+- [ ] Week 13-14: Privacidad y respuesta
+- [ ] Week 15: Entornos modernos
+- [ ] Week 16: Proyecto final y CTF
 - [ ] General (todas las semanas)
 
 ## ⚠️ Consideraciones Éticas

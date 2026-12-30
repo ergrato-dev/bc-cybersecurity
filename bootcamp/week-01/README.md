@@ -1,7 +1,7 @@
 # 🛡️ Semana 01: Fundamentos de Ciberseguridad
 
 <p align="center">
-  <img src="0-assets/week-01-header.svg" alt="Week 01 Header" width="800">
+  <img src="0-assets/01-triada-cia.svg" alt="Triada CIA: confidencialidad, integridad y disponibilidad" width="800">
 </p>
 
 ## 🎯 Objetivos de Aprendizaje
@@ -31,10 +31,11 @@ week-01/
 ├── README.md                    ← Estás aquí
 ├── rubrica-evaluacion.md        # Criterios de evaluación
 ├── 0-assets/                    # Recursos visuales
-│   ├── week-01-header.svg
-│   ├── 01-cia-triad.svg
+│   ├── 01-triada-cia.svg
 │   ├── 02-threat-actors.svg
-│   └── 03-threat-modeling.svg
+│   ├── 03-cyber-kill-chain.svg
+│   ├── 04-stride-framework.svg
+│   └── 05-risk-matrix.svg
 ├── 1-teoria/                    # Material teórico
 │   ├── 01-intro-ciberseguridad.md
 │   ├── 02-triada-cia.md
@@ -45,8 +46,7 @@ week-01/
 │   └── 02-threat-model-personal/
 ├── 3-proyecto/                  # Proyecto semanal
 │   ├── README.md
-│   ├── starter/
-│   └── solution/                # ⚠️ Solo instructores
+│   └── starter/
 ├── 4-recursos/                  # Material adicional
 │   ├── ebooks-free/
 │   ├── videografia/
@@ -59,23 +59,23 @@ week-01/
 
 ## 📝 Contenidos
 
-### 1️⃣ Teoría (1.5-2 horas)
+### 1️⃣ Teoría (3 horas)
 
 | #   | Tema                                                                    | Descripción                                  | Duración |
 | --- | ----------------------------------------------------------------------- | -------------------------------------------- | -------- |
-| 1   | [Introducción a la Ciberseguridad](1-teoria/01-intro-ciberseguridad.md) | Qué es, historia, importancia actual         | 25 min   |
-| 2   | [La Triada CIA](1-teoria/02-triada-cia.md)                              | Confidencialidad, Integridad, Disponibilidad | 30 min   |
-| 3   | [Amenazas y Actores](1-teoria/03-amenazas-actores.md)                   | Tipos de amenazas, hackers, APTs             | 25 min   |
-| 4   | [Threat Modeling](1-teoria/04-threat-modeling.md)                       | STRIDE, análisis de riesgos, modelado        | 30 min   |
+| 1   | [Introducción a la Ciberseguridad](1-teoria/01-intro-ciberseguridad.md) | Qué es, historia, importancia actual         | 45 min   |
+| 2   | [La Triada CIA](1-teoria/02-triada-cia.md)                              | Confidencialidad, Integridad, Disponibilidad | 45 min   |
+| 3   | [Amenazas y Actores](1-teoria/03-amenazas-actores.md)                   | Tipos de amenazas, hackers, APTs             | 45 min   |
+| 4   | [Threat Modeling](1-teoria/04-threat-modeling.md)                       | STRIDE, análisis de riesgos, modelado        | 45 min   |
 
-### 2️⃣ Ejercicios (2-2.5 horas)
+### 2️⃣ Ejercicios (3.5 horas)
 
 | #   | Ejercicio                                                       | Descripción                                   | Duración |
 | --- | --------------------------------------------------------------- | --------------------------------------------- | -------- |
-| 1   | [Identificar Amenazas](2-ejercicios/01-identificar-amenazas/)   | Analizar escenarios y clasificar amenazas     | 45 min   |
-| 2   | [Threat Model Personal](2-ejercicios/02-threat-model-personal/) | Crear modelo de amenazas para tu vida digital | 60 min   |
+| 1   | [Identificar Amenazas](2-ejercicios/01-identificar-amenazas/)   | Analizar escenarios y clasificar amenazas     | 90 min   |
+| 2   | [Threat Model Personal](2-ejercicios/02-threat-model-personal/) | Crear modelo de amenazas para tu vida digital | 120 min  |
 
-### 3️⃣ Proyecto (1.5-2 horas)
+### 3️⃣ Proyecto (3.5 horas)
 
 | Proyecto                                               | Descripción                                                   |
 | ------------------------------------------------------ | ------------------------------------------------------------- |
@@ -86,12 +86,11 @@ week-01/
 ## ⏱️ Distribución del Tiempo
 
 ```
-Total: 6 horas
+Total: 10 horas
 
-┌─────────────────────────────────────────────────────────────┐
-│  Teoría (1.5-2h)  │  Ejercicios (2-2.5h)  │  Proyecto (2h)  │
-│       25%         │         40%           │       35%       │
-└─────────────────────────────────────────────────────────────┘
+Teoría      3.0 h  (30%)
+Ejercicios  3.5 h  (35%)
+Proyecto    3.5 h  (35%)
 ```
 
 ---
@@ -129,10 +128,10 @@ Al finalizar esta semana debes entregar:
 
 | ⬅️ Anterior |           Inicio            |           Siguiente ➡️            |
 | :---------: | :-------------------------: | :-------------------------------: |
-|      -      | [🏠 Bootcamp](../README.md) | [Semana 02](../week-02/README.md) |
+|      -      | [🏠 Bootcamp](../README.md) | Semana 02 (pendiente) |
 
 ---
 
 <p align="center">
-  <em>Semana 1 de 8 • Fundamentos de Ciberseguridad</em>
+  <em>Semana 1 de 16 • Fundamentos de Ciberseguridad</em>
 </p>

@@ -244,4 +244,4 @@
 
 |            ⬅️ Semana             |              Siguiente Glosario ➡️              |
 | :------------------------------: | :---------------------------------------------: |
-| [README Semana 01](../README.md) | [Glosario Semana 02](../../week-02/5-glosario/) |
+| [README Semana 01](../README.md) | Glosario Semana 02 (pendiente) |

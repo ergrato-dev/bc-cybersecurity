@@ -111,6 +111,8 @@ git merge upstream/main
 
 ### Verificar Labs Docker
 
+> La carpeta `labs/` está planificada y aún no existe. Estos pasos aplican cuando se agregue.
+
 ```bash
 # Asegurar que los labs funcionan
 cd labs/
@@ -165,7 +167,7 @@ nmap -sV -sC -oN "$OUTPUT_DIR/scan.txt" "$TARGET"
 #!/usr/bin/env python3
 """
 Script de ejemplo: Generador de hashes seguros
-Semana 03 - Criptografía
+Semana 04 - Hashing
 """
 import hashlib
 import secrets
@@ -272,7 +274,7 @@ Add hands-on exercise covering:
 This enables students to understand password security weaknesses."
 
 # Corrección
-git commit -m "fix(week-03): correct AES key size in encryption example
+git commit -m "fix(week-05): correct AES key size in encryption example
 
 The example used 128-bit key but documentation stated 256-bit.
 Now both match and follow best practices.
@@ -280,16 +282,16 @@ Now both match and follow best practices.
 Closes #15"
 
 # Seguridad
-git commit -m "security(week-05): update TLS configuration examples
+git commit -m "security(week-08): update TLS configuration examples
 
 BREAKING CHANGE: Removed TLS 1.0 and 1.1 examples.
 Only TLS 1.2+ configurations are now shown."
 
 # Documentación
-git commit -m "docs(week-03): add cryptography theory diagrams"
+git commit -m "docs(week-04): add cryptography theory diagrams"
 
 # Lab
-git commit -m "lab(week-06): add SQL injection practice environment
+git commit -m "lab(week-09): add SQL injection practice environment
 
 Includes:
 - DVWA configuration
@@ -331,7 +333,7 @@ bc-cybersecurity/
 │       ├── 3-proyecto/
 │       ├── 4-recursos/
 │       └── 5-glosario/
-├── labs/
+├── labs/                     # Planificada, aún no existe
 │   ├── docker-compose.yml
 │   └── vulnerable-apps/
 ├── CONTRIBUTING.md
