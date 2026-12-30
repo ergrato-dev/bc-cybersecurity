@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Inyección indirecta</title>
+  <desc id="d">El atacante envía un correo con una orden. El asistente lo lee junto con la pregunta de la usuaria. El modelo pide una herramienta y la compuerta decide si se ejecuta.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="390" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Inyección indirecta</text>
+  <line x1="220" y1="111" x2="330" y2="155" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="220" y1="241" x2="330" y2="197" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="530" y1="176" x2="640" y2="176" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="30" y="80" width="190" height="62" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="125" y="105.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Usuaria</text>
+  <text x="125" y="126.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">«resume mis correos»</text>
+  <rect x="30" y="210" width="190" height="62" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="125" y="235.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Atacante</text>
+  <text x="125" y="256.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">correo con una orden</text>
+  <rect x="330" y="135" width="200" height="82" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="430" y="160" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Modelo</text>
+  <text x="430" y="181" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">lee todo como texto</text>
+  <text x="430" y="202" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">no separa orden y dato</text>
+  <rect x="640" y="135" width="220" height="82" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="750" y="160" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Compuerta: tu código</text>
+  <text x="750" y="181" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">rol, argumentos, dueño</text>
+  <text x="750" y="202" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">confirmación, límite</text>
+  <text x="585" y="162" font-size="15" fill="#9aa4af" text-anchor="middle">pide</text>
+  <text x="750" y="250" font-size="15" fill="#3fb950" text-anchor="middle">aquí se decide</text>
+  <text x="450" y="325" font-size="15" fill="#9aa4af" text-anchor="middle">Datos privados + contenido no confiable + salida hacia afuera: quita al menos una</text>
+  <text x="450" y="355" font-size="15" fill="#9aa4af" text-anchor="middle">Diseña como si el modelo fuera a obedecer al atacante</text>
+</svg>

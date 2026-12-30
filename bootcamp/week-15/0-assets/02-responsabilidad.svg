@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Quién protege qué</title>
+  <desc id="d">En un servidor virtual te toca casi todo; en software como servicio, solo los datos y los accesos. Los datos siempre son tu responsabilidad.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="380" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Quién protege qué</text>
+  <rect x="40" y="95" width="250" height="48" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="165" y="124" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Datos y accesos</text>
+  <rect x="40" y="153" width="250" height="48" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="165" y="182" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Aplicación</text>
+  <rect x="40" y="211" width="250" height="48" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="165" y="240" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Sistema operativo</text>
+  <rect x="40" y="269" width="250" height="48" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="165" y="298" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Edificio y equipos</text>
+  <rect x="325" y="95" width="250" height="48" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="450" y="124" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Datos y accesos</text>
+  <rect x="325" y="153" width="250" height="48" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="450" y="182" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Aplicación</text>
+  <rect x="325" y="211" width="250" height="48" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="450" y="240" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Sistema operativo</text>
+  <rect x="325" y="269" width="250" height="48" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="450" y="298" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Edificio y equipos</text>
+  <rect x="610" y="95" width="250" height="48" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="735" y="124" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Datos y accesos</text>
+  <rect x="610" y="153" width="250" height="48" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="735" y="182" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Aplicación</text>
+  <rect x="610" y="211" width="250" height="48" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="735" y="240" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Sistema operativo</text>
+  <rect x="610" y="269" width="250" height="48" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="735" y="298" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Edificio y equipos</text>
+  <text x="165" y="80" font-size="15" fill="#9aa4af" text-anchor="middle">Servidor virtual</text>
+  <text x="450" y="80" font-size="15" fill="#9aa4af" text-anchor="middle">Plataforma</text>
+  <text x="735" y="80" font-size="15" fill="#9aa4af" text-anchor="middle">Software como servicio</text>
+  <text x="450" y="350" font-size="15" fill="#9aa4af" text-anchor="middle">Ámbar: tú. Azul: el proveedor. La primera fila nunca cambia de dueño.</text>
+</svg>

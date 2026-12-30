@@ -72,6 +72,6 @@ Los registros contienen datos de personas. Revísalos solo si es tu función y p
 
 | ⬅️ Anterior | Inicio | Siguiente ➡️ |
 | :---: | :---: | :---: |
-| [Semana 13](../week-13/README.md) | [🏠 Bootcamp](../README.md) | Semana 15 (pendiente) |
+| [Semana 13](../week-13/README.md) | [🏠 Bootcamp](../README.md) | [Semana 15](../week-15/README.md) |
 
 <p align="center"><em>Semana 14 de 16 • Detección y respuesta a incidentes</em></p>

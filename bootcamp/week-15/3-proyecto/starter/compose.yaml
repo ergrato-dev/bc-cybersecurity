@@ -1,0 +1,30 @@
+# INSEGURO A PROPÓSITO. No lo levantes así: corrígelo primero.
+name: asistente
+services:
+  api:
+    image: bc-cybersecurity-lab:1.2.0
+    command: python -m http.server 8000 --directory /srv
+    user: root
+    environment:
+      CLAVE_BASE: cambiar-esto
+    ports:
+      - "8000:8000"
+
+  db:
+    image: postgres:latest
+    environment:
+      POSTGRES_PASSWORD: cambiar-esto
+    ports:
+      - "5432:5432"
+    volumes:
+      - datos:/var/lib/postgresql
+
+  panel:
+    image: bc-cybersecurity-lab:1.2.0
+    command: sleep infinity
+    privileged: true
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+
+volumes:
+  datos:

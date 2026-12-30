@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Contenedor y máquina virtual</title>
+  <desc id="d">Los contenedores comparten el núcleo del servidor. Cada máquina virtual tiene su propio núcleo sobre un hipervisor.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="380" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Contenedor y máquina virtual</text>
+  <rect x="50" y="85" width="110" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="105" y="118" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">app A</text>
+  <rect x="175" y="85" width="110" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="230" y="118" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">app B</text>
+  <rect x="300" y="85" width="110" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="355" y="118" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">app C</text>
+  <rect x="50" y="160" width="360" height="56" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="230" y="182.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Un solo núcleo</text>
+  <text x="230" y="203.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">lo comparten todos</text>
+  <rect x="50" y="235" width="360" height="50" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="230" y="265" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Servidor</text>
+  <rect x="490" y="85" width="170" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="575" y="118" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">app A</text>
+  <rect x="690" y="85" width="170" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="775" y="118" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">app B</text>
+  <rect x="490" y="160" width="170" height="56" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="575" y="193" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">núcleo A</text>
+  <rect x="690" y="160" width="170" height="56" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="775" y="193" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">núcleo B</text>
+  <rect x="490" y="235" width="370" height="50" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="675" y="265" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Hipervisor y servidor</text>
+  <text x="230" y="68" font-size="15" fill="#9aa4af" text-anchor="middle">Contenedores</text>
+  <text x="675" y="68" font-size="15" fill="#9aa4af" text-anchor="middle">Máquinas virtuales</text>
+  <text x="450" y="325" font-size="15" fill="#f85149" text-anchor="middle">Una falla del núcleo compartido afecta a todos los contenedores</text>
+  <text x="450" y="355" font-size="15" fill="#9aa4af" text-anchor="middle">Por eso importan el usuario, las capacidades y los montajes</text>
+</svg>

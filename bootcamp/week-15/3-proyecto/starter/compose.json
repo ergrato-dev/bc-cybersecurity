@@ -1,0 +1,90 @@
+{
+  "name": "asistente",
+  "networks": {
+    "default": {
+      "name": "asistente_default",
+      "ipam": {}
+    }
+  },
+  "services": {
+    "api": {
+      "command": [
+        "python",
+        "-m",
+        "http.server",
+        "8000",
+        "--directory",
+        "/srv"
+      ],
+      "entrypoint": null,
+      "environment": {
+        "CLAVE_BASE": "cambiar-esto"
+      },
+      "image": "bc-cybersecurity-lab:1.2.0",
+      "networks": {
+        "default": null
+      },
+      "user": "root",
+      "ports": [
+        {
+          "mode": "ingress",
+          "target": 8000,
+          "published": "8000",
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "db": {
+      "command": null,
+      "entrypoint": null,
+      "environment": {
+        "POSTGRES_PASSWORD": "cambiar-esto"
+      },
+      "image": "postgres:latest",
+      "networks": {
+        "default": null
+      },
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "datos",
+          "target": "/var/lib/postgresql",
+          "volume": {}
+        }
+      ],
+      "ports": [
+        {
+          "mode": "ingress",
+          "target": 5432,
+          "published": "5432",
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "panel": {
+      "command": [
+        "sleep",
+        "infinity"
+      ],
+      "entrypoint": null,
+      "image": "bc-cybersecurity-lab:1.2.0",
+      "networks": {
+        "default": null
+      },
+      "privileged": true,
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/var/run/docker.sock",
+          "target": "/var/run/docker.sock",
+          "bind": {}
+        }
+      ]
+    }
+  },
+  "volumes": {
+    "datos": {
+      "name": "asistente_datos"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "informes": [
+    {
+      "Effect": "Allow",
+      "Action": "almacen:Leer",
+      "Resource": "facturas/2026/*"
+    }
+  ],
+  "respaldo": [
+    {
+      "Effect": "Allow",
+      "Action": "almacen:*",
+      "Resource": "copias/*"
+    },
+    {
+      "Effect": "Deny",
+      "Action": "almacen:Borrar",
+      "Resource": "*"
+    }
+  ],
+  "temporal": [
+    {
+      "Effect": "Allow",
+      "Action": "*",
+      "Resource": "*"
+    }
+  ],
+  "soporte": [
+    {
+      "Effect": "Allow",
+      "Action": "identidad:CrearUsuario",
+      "Resource": "*"
+    },
+    {
+      "Effect": "Allow",
+      "Action": "almacen:Leer",
+      "Resource": "manuales/*"
+    }
+  ]
+}
