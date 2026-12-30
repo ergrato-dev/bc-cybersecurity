@@ -72,6 +72,6 @@ Practica solo en el laboratorio. Probar estas entradas en un sitio ajeno sin aut
 
 | ⬅️ Anterior | Inicio | Siguiente ➡️ |
 | :---: | :---: | :---: |
-| [Semana 08](../week-08/README.md) | [🏠 Bootcamp](../README.md) | Semana 10 (pendiente) |
+| [Semana 08](../week-08/README.md) | [🏠 Bootcamp](../README.md) | [Semana 10](../week-10/README.md) |
 
 <p align="center"><em>Semana 9 de 16 • Seguridad de software I</em></p>

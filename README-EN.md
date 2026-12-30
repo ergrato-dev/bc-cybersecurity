@@ -16,7 +16,7 @@
 
 ---
 
-> 🚧 **Under construction: 9 of 16 weeks published.** Weeks 01 to 09 are available today; the rest are pending and their syllabus may change.
+> 🚧 **Under construction: 10 of 16 weeks published.** Weeks 01 to 10 are available today; the rest are pending and their syllabus may change.
 
 ## 📋 Description
 
@@ -118,7 +118,7 @@ bootcamp/week-XX/
 | [07](bootcamp/week-07/README.md) | [Secure Networks](bootcamp/week-07/README.md) | Wi-Fi (WPA2/WPA3), VPN, SSH, firewalls, secure DNS |
 | [08](bootcamp/week-08/README.md) | [HTTPS/TLS and Post-Quantum Transition](bootcamp/week-08/README.md) | TLS, data in transit, ML-KEM and ML-DSA (FIPS 203 and 204) |
 | [09](bootcamp/week-09/README.md) | [Software Security I](bootcamp/week-09/README.md) | SQL injection, XSS, CSRF: detection and mitigation |
-| 10 | Software Security II | OWASP Top 10:2025, access control, APIs |
+| [10](bootcamp/week-10/README.md) | [Software Security II](bootcamp/week-10/README.md) | OWASP Top 10:2025, access control, APIs |
 | 11 | System Security | Malware, DDoS, buffer overflow, basic reverse engineering, hardening |
 | 12 | Vulnerabilities and Supply Chain | CVE/CVSS, prioritization, dependencies, SBOM |
 | 13 | Privacy | Tracking, cookies, fingerprinting, Tor, Colombian Law 1581 of 2012 |

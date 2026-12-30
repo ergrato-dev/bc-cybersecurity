@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">OWASP Top 10:2025 en este bootcamp</title>
+  <desc id="d">A01 Control de acceso: semana 10. A02 Configuración: semanas 10 y 11. A03 Cadena de suministro: semana 12. A04 Criptografía: semanas 04 a 08. A05 Inyección: semana 09. A06 Diseño inseguro: semanas 01 y 10. A07 Autenticación: semana 02. A08 Integridad: semanas 06 y 12. A09 Registro y alerta: semana 14. A10 Condiciones excepcionales: semana 10</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="480" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">OWASP Top 10:2025 en este bootcamp</text>
+  <rect x="60" y="75" width="380" height="56" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="250" y="97.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">A01 Control de acceso</text>
+  <text x="250" y="118.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">semana 10</text>
+  <rect x="60" y="145" width="380" height="56" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="250" y="167.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">A02 Configuración</text>
+  <text x="250" y="188.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">semanas 10 y 11</text>
+  <rect x="60" y="215" width="380" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="250" y="237.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">A03 Cadena de suministro</text>
+  <text x="250" y="258.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">semana 12</text>
+  <rect x="60" y="285" width="380" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="250" y="307.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">A04 Criptografía</text>
+  <text x="250" y="328.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">semanas 04 a 08</text>
+  <rect x="60" y="355" width="380" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="250" y="377.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">A05 Inyección</text>
+  <text x="250" y="398.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">semana 09</text>
+  <rect x="460" y="75" width="380" height="56" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="650" y="97.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">A06 Diseño inseguro</text>
+  <text x="650" y="118.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">semanas 01 y 10</text>
+  <rect x="460" y="145" width="380" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="650" y="167.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">A07 Autenticación</text>
+  <text x="650" y="188.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">semana 02</text>
+  <rect x="460" y="215" width="380" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="650" y="237.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">A08 Integridad</text>
+  <text x="650" y="258.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">semanas 06 y 12</text>
+  <rect x="460" y="285" width="380" height="56" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="650" y="307.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">A09 Registro y alerta</text>
+  <text x="650" y="328.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">semana 14</text>
+  <rect x="460" y="355" width="380" height="56" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="650" y="377.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">A10 Condiciones excepcionales</text>
+  <text x="650" y="398.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">semana 10</text>
+  <text x="450" y="455" font-size="15" fill="#9aa4af" text-anchor="middle">En verde, lo que trabajas esta semana</text>
+</svg>
