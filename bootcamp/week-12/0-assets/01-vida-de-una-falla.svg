@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Vida de una vulnerabilidad</title>
+  <desc id="d">Se descubre, se reporta, se publica el arreglo con su CVE y se instala. Entre la publicación y la instalación está el mayor peligro.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="340" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Vida de una vulnerabilidad</text>
+  <line x1="221" y1="131" x2="243" y2="131" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="439" y1="131" x2="461" y2="131" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="657" y1="131" x2="679" y2="131" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="25" y="95" width="196" height="72" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="123" y="125.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Se descubre</text>
+  <text x="123" y="146.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">quizá por un atacante</text>
+  <rect x="243" y="95" width="196" height="72" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="341" y="125.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Se reporta</text>
+  <text x="341" y="146.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">al fabricante</text>
+  <rect x="461" y="95" width="196" height="72" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="559" y="125.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Sale el arreglo</text>
+  <text x="559" y="146.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">se publica el CVE</text>
+  <rect x="679" y="95" width="196" height="72" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="777" y="125.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Lo instalas</text>
+  <text x="777" y="146.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">y lo verificas</text>
+  <text x="660" y="205" font-size="15" fill="#f85149" text-anchor="middle">la ventana más peligrosa</text>
+  <text x="660" y="228" font-size="15" fill="#9aa4af" text-anchor="middle">el parche muestra dónde estaba la falla</text>
+  <text x="180" y="205" font-size="15" fill="#9aa4af" text-anchor="middle">día cero: se explota sin que haya arreglo</text>
+  <text x="450" y="300" font-size="15" fill="#9aa4af" text-anchor="middle">Equifax, 2017: arreglo en marzo, intrusión en mayo</text>
+</svg>

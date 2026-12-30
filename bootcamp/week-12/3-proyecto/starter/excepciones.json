@@ -1,0 +1,14 @@
+[
+  {
+    "id": "CVE-2024-56326",
+    "motivo": "No usamos el entorno restringido ni plantillas escritas por usuarios",
+    "responsable": "equipo de plataforma",
+    "vence": "2099-12-31"
+  },
+  {
+    "id": "CVE-2021-33503",
+    "motivo": "Las direcciones salen de una lista fija",
+    "responsable": "equipo de plataforma",
+    "vence": "2026-06-30"
+  }
+]

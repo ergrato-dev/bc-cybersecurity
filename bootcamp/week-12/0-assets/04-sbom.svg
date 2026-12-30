@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Del inventario a la decisión</title>
+  <desc id="d">El archivo de bloqueo produce un SBOM, que se compara con los avisos de fallas y con tu contexto para decidir plazos.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="330" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Del inventario a la decisión</text>
+  <line x1="210" y1="123" x2="270" y2="123" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="450" y1="123" x2="510" y2="123" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="670" y1="123" x2="730" y2="123" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="400" y1="215" x2="540" y2="156" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="800" y1="215" x2="800" y2="156" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="30" y="90" width="180" height="66" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="120" y="117.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">uv.lock</text>
+  <text x="120" y="138.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">versiones exactas</text>
+  <rect x="270" y="90" width="180" height="66" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="360" y="117.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">SBOM</text>
+  <text x="360" y="138.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">inventario</text>
+  <rect x="510" y="90" width="160" height="66" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="590" y="117.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Hallazgos</text>
+  <text x="590" y="138.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">CVE que aplican</text>
+  <rect x="730" y="90" width="140" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="800" y="117.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Plazo</text>
+  <text x="800" y="138.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">y responsable</text>
+  <rect x="270" y="215" width="180" height="60" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="360" y="239.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Avisos</text>
+  <text x="360" y="260.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">OSV, KEV, EPSS</text>
+  <rect x="710" y="215" width="180" height="60" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="800" y="239.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Tu contexto</text>
+  <text x="800" y="260.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">exposición, datos</text>
+  <text x="450" y="310" font-size="15" fill="#9aa4af" text-anchor="middle">Guarda el SBOM de cada versión: los avisos de mañana se comparan con lo de hoy</text>
+</svg>

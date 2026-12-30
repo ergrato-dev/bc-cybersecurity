@@ -1,0 +1,90 @@
+[
+  {
+    "id": "CVE-2024-34064",
+    "package": "jinja2",
+    "cvss": 5.4,
+    "epss": 0.0098,
+    "kev": false,
+    "ranges": [
+      {
+        "introduced": "0",
+        "fixed": "3.1.4"
+      }
+    ],
+    "resumen": "El filtro xmlattr acepta claves inseguras"
+  },
+  {
+    "id": "CVE-2024-56326",
+    "package": "jinja2",
+    "cvss": 7.8,
+    "epss": 0.0052,
+    "kev": false,
+    "ranges": [
+      {
+        "introduced": "0",
+        "fixed": "3.1.5"
+      }
+    ],
+    "resumen": "Escape del entorno restringido mediante el método format"
+  },
+  {
+    "id": "CVE-2024-47081",
+    "package": "requests",
+    "cvss": 5.3,
+    "epss": 0.0104,
+    "kev": false,
+    "ranges": [
+      {
+        "introduced": "0",
+        "fixed": "2.32.4"
+      }
+    ],
+    "resumen": "Fuga de credenciales de .netrc con direcciones maliciosas"
+  },
+  {
+    "id": "CVE-2021-33503",
+    "package": "urllib3",
+    "cvss": 7.5,
+    "epss": 0.0286,
+    "kev": false,
+    "ranges": [
+      {
+        "introduced": "1.25.4",
+        "fixed": "1.26.5"
+      }
+    ],
+    "resumen": "Consumo excesivo de CPU al analizar una dirección"
+  },
+  {
+    "id": "CVE-2023-43804",
+    "package": "urllib3",
+    "cvss": 5.9,
+    "epss": 0.0136,
+    "kev": false,
+    "ranges": [
+      {
+        "introduced": "2.0.0",
+        "fixed": "2.0.6"
+      },
+      {
+        "introduced": "0",
+        "fixed": "1.26.17"
+      }
+    ],
+    "resumen": "La cabecera Cookie sigue en redirecciones a otro origen"
+  },
+  {
+    "id": "CVE-2020-14343",
+    "package": "pyyaml",
+    "cvss": 9.8,
+    "epss": 0.0624,
+    "kev": false,
+    "ranges": [
+      {
+        "introduced": "0",
+        "fixed": "5.4"
+      }
+    ],
+    "resumen": "Ejecución de código al cargar YAML no confiable"
+  }
+]

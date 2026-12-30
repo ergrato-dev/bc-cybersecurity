@@ -216,6 +216,7 @@ node_modules/
 package-lock.json
 yarn.lock
 uv.lock
+!bootcamp/week-12/3-proyecto/starter/uv.lock
 !labs/uv.lock
 
 # -----------------------------------------------------------------------------

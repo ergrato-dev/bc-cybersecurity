@@ -1,6 +1,6 @@
 # 🗓️ Índice de semanas
 
-16 semanas de 10 horas (160 horas). Publicadas: 10 de 16.
+16 semanas de 10 horas (160 horas). Publicadas: 11 de 16 (falta la 11).
 
 | Semana | Tema | Estado |
 | --- | --- | --- |
@@ -15,7 +15,7 @@
 | [09](week-09/README.md) | [Seguridad de software I](week-09/README.md) | ✅ |
 | [10](week-10/README.md) | [Seguridad de software II](week-10/README.md) | ✅ |
 | 11 | Seguridad de sistemas | 🚧 |
-| 12 | Vulnerabilidades y cadena de suministro | 🚧 |
+| [12](week-12/README.md) | [Vulnerabilidades y cadena de suministro](week-12/README.md) | ✅ |
 | 13 | Privacidad | 🚧 |
 | 14 | Detección y respuesta a incidentes | 🚧 |
 | 15 | Contenedores, nube y LLM | 🚧 |

@@ -16,7 +16,7 @@
 
 ---
 
-> 🚧 **En construcción: 10 de 16 semanas publicadas.** Hoy están disponibles las semanas 01 a 10; el resto está pendiente y su temario puede cambiar.
+> 🚧 **En construcción: 11 de 16 semanas publicadas.** Hoy están disponibles las semanas 01 a 10 y 12; el resto está pendiente y su temario puede cambiar.
 
 ## 📋 Descripción
 
@@ -120,7 +120,7 @@ bootcamp/week-XX/
 | [09](bootcamp/week-09/README.md) | [Seguridad de software I](bootcamp/week-09/README.md) | SQL injection, XSS, CSRF: detección y mitigación |
 | [10](bootcamp/week-10/README.md) | [Seguridad de software II](bootcamp/week-10/README.md) | OWASP Top 10:2025, control de acceso, APIs |
 | 11 | Seguridad de sistemas | Malware, DDoS, buffer overflow, reverse engineering básico, hardening |
-| 12 | Vulnerabilidades y cadena de suministro | CVE/CVSS, priorización, dependencias, SBOM |
+| [12](bootcamp/week-12/README.md) | [Vulnerabilidades y cadena de suministro](bootcamp/week-12/README.md) | CVE/CVSS, priorización, dependencias, SBOM |
 | 13 | Privacidad | Tracking, cookies, fingerprinting, Tor, Ley 1581 de 2012 (Colombia) |
 | 14 | Detección y respuesta a incidentes | Registros, alertas, contención, recuperación, lecciones aprendidas |
 | 15 | Contenedores, nube y LLM | Aislamiento, permisos, secretos, OWASP Top 10 for LLM Applications 2025 |

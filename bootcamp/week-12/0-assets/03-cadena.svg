@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Lo que hay detrás de una instalación</title>
+  <desc id="d">El mantenedor escribe código, un proceso lo construye, un registro lo distribuye y tu proyecto lo instala. Cada paso se puede atacar y tiene una defensa.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="380" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Lo que hay detrás de una instalación</text>
+  <line x1="221" y1="128" x2="243" y2="128" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="439" y1="128" x2="461" y2="128" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="657" y1="128" x2="679" y2="128" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="25" y="95" width="196" height="66" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="123" y="122.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Mantenedor</text>
+  <text x="123" y="143.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">escribe</text>
+  <rect x="243" y="95" width="196" height="66" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="341" y="122.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Construcción</text>
+  <text x="341" y="143.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">compila y firma</text>
+  <rect x="461" y="95" width="196" height="66" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="559" y="122.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Registro</text>
+  <text x="559" y="143.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">PyPI, npm</text>
+  <rect x="679" y="95" width="196" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="777" y="122.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Tu proyecto</text>
+  <text x="777" y="143.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">instala</text>
+  <text x="123" y="195" font-size="15" fill="#f85149" text-anchor="middle">cuenta robada, infiltrado</text>
+  <text x="341" y="195" font-size="15" fill="#f85149" text-anchor="middle">proceso alterado</text>
+  <text x="559" y="195" font-size="15" fill="#f85149" text-anchor="middle">nombre parecido</text>
+  <text x="777" y="195" font-size="15" fill="#f85149" text-anchor="middle">script al instalar</text>
+  <text x="123" y="235" font-size="15" fill="#3fb950" text-anchor="middle">MFA, revisión</text>
+  <text x="341" y="235" font-size="15" fill="#3fb950" text-anchor="middle">procedencia</text>
+  <text x="559" y="235" font-size="15" fill="#3fb950" text-anchor="middle">nombre exacto, espera</text>
+  <text x="777" y="235" font-size="15" fill="#3fb950" text-anchor="middle">bloqueo con hash</text>
+  <text x="450" y="300" font-size="15" fill="#9aa4af" text-anchor="middle">Rojo: por dónde atacan. Verde: qué lo dificulta.</text>
+  <text x="450" y="335" font-size="15" fill="#9aa4af" text-anchor="middle">Un paquete arrastra otros: revisa también los transitivos</text>
+</svg>
