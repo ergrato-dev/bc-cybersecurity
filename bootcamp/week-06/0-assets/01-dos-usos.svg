@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Un par de claves, dos direcciones</title>
+  <desc id="d">Para confidencialidad se cifra con la clave pública de Ana y ella descifra con la privada. Para firmar, Ana usa la privada y cualquiera comprueba con la pública.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="400" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Un par de claves, dos direcciones</text>
+  <line x1="230" y1="128" x2="350" y2="128" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="550" y1="128" x2="670" y2="128" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="230" y1="288" x2="350" y2="288" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="550" y1="288" x2="670" y2="288" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="30" y="95" width="200" height="66" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="130" y="122.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Cualquiera</text>
+  <text x="130" y="143.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">cifra</text>
+  <rect x="350" y="95" width="200" height="66" rx="8" fill="#161b22" stroke="#6e7681" stroke-width="2"/>
+  <text x="450" y="122.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Mensaje cifrado</text>
+  <text x="450" y="143.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">viaja a la vista</text>
+  <rect x="670" y="95" width="200" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="770" y="122.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Ana</text>
+  <text x="770" y="143.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">descifra</text>
+  <rect x="30" y="255" width="200" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="130" y="282.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Ana</text>
+  <text x="130" y="303.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">firma</text>
+  <rect x="350" y="255" width="200" height="66" rx="8" fill="#161b22" stroke="#6e7681" stroke-width="2"/>
+  <text x="450" y="282.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Mensaje firmado</text>
+  <text x="450" y="303.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">cualquiera lo lee</text>
+  <rect x="670" y="255" width="200" height="66" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="770" y="282.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Cualquiera</text>
+  <text x="770" y="303.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">comprueba</text>
+  <text x="450" y="75" font-size="15" fill="#e6edf3" text-anchor="middle">Confidencialidad</text>
+  <text x="290" y="185" font-size="15" fill="#58a6ff" text-anchor="middle">pública de Ana</text>
+  <text x="610" y="185" font-size="15" fill="#f85149" text-anchor="middle">privada de Ana</text>
+  <text x="450" y="235" font-size="15" fill="#e6edf3" text-anchor="middle">Firma</text>
+  <text x="290" y="345" font-size="15" fill="#f85149" text-anchor="middle">privada de Ana</text>
+  <text x="610" y="345" font-size="15" fill="#58a6ff" text-anchor="middle">pública de Ana</text>
+  <text x="450" y="380" font-size="15" fill="#9aa4af" text-anchor="middle">La clave privada hace lo que solo su dueño debe poder hacer</text>
+</svg>

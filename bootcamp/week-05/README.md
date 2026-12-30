@@ -71,6 +71,6 @@ Cifra solo archivos y equipos tuyos o con autorización de su dueño. Antes de c
 
 | ⬅️ Anterior | Inicio | Siguiente ➡️ |
 | :---: | :---: | :---: |
-| [Semana 04](../week-04/README.md) | [🏠 Bootcamp](../README.md) | Semana 06 (pendiente) |
+| [Semana 04](../week-04/README.md) | [🏠 Bootcamp](../README.md) | [Semana 06](../week-06/README.md) |
 
 <p align="center"><em>Semana 5 de 16 • Cifrado simétrico</em></p>

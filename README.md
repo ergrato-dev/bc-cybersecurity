@@ -16,7 +16,7 @@
 
 ---
 
-> 🚧 **En construcción: 5 de 16 semanas publicadas.** Hoy están disponibles las semanas 01 a 05; el resto está pendiente y su temario puede cambiar.
+> 🚧 **En construcción: 6 de 16 semanas publicadas.** Hoy están disponibles las semanas 01 a 06; el resto está pendiente y su temario puede cambiar.
 
 ## 📋 Descripción
 
@@ -114,7 +114,7 @@ bootcamp/week-XX/
 | [03](bootcamp/week-03/README.md) | [Phishing e ingeniería social](bootcamp/week-03/README.md) | Phishing, pretexting, fraude con IA, reporte de incidentes |
 | [04](bootcamp/week-04/README.md) | [Hashing](bootcamp/week-04/README.md) | Funciones hash criptográficas, sal, rainbow tables, almacenamiento de contraseñas |
 | [05](bootcamp/week-05/README.md) | [Cifrado simétrico](bootcamp/week-05/README.md) | AES, modos autenticados, cifrado de disco, datos en reposo |
-| 06 | Cifrado asimétrico y PKI | RSA, Diffie-Hellman, firmas digitales, certificados |
+| [06](bootcamp/week-06/README.md) | [Cifrado asimétrico y PKI](bootcamp/week-06/README.md) | RSA, Diffie-Hellman, firmas digitales, certificados |
 | 07 | Redes seguras | Wi-Fi (WPA2/WPA3), VPN, SSH, firewalls, DNS seguro |
 | 08 | HTTPS/TLS y transición poscuántica | TLS, datos en tránsito, ML-KEM y ML-DSA (FIPS 203 y 204) |
 | 09 | Seguridad de software I | SQL injection, XSS, CSRF: detección y mitigación |
