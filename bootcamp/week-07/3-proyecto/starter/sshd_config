@@ -1,0 +1,8 @@
+Port 2222
+PasswordAuthentication yes
+PermitRootLogin yes
+PermitEmptyPasswords yes
+MaxAuthTries 10
+X11Forwarding yes
+Ciphers aes256-gcm@openssh.com,aes128-cbc
+MACs hmac-sha2-256-etm@openssh.com,hmac-sha1

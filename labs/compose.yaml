@@ -3,8 +3,11 @@
 #   docker compose -f labs/compose.yaml run --rm lab
 services:
   lab:
-    build: .
-    image: bc-cybersecurity-lab:1.0.0
+    build:
+      context: .
+      args:
+        LAB_UID: "${LAB_UID:-1000}"
+    image: bc-cybersecurity-lab:1.1.0
     user: "${LAB_UID:-1000}:${LAB_GID:-1000}"
     working_dir: /work
     volumes:

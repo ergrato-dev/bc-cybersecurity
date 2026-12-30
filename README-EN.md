@@ -16,7 +16,7 @@
 
 ---
 
-> 🚧 **Under construction: 6 of 16 weeks published.** Weeks 01 to 06 are available today; the rest are pending and their syllabus may change.
+> 🚧 **Under construction: 7 of 16 weeks published.** Weeks 01 to 07 are available today; the rest are pending and their syllabus may change.
 
 ## 📋 Description
 
@@ -115,7 +115,7 @@ bootcamp/week-XX/
 | [04](bootcamp/week-04/README.md) | [Hashing](bootcamp/week-04/README.md) | Cryptographic hash functions, salting, rainbow tables, password storage |
 | [05](bootcamp/week-05/README.md) | [Symmetric Encryption](bootcamp/week-05/README.md) | AES, authenticated modes, disk encryption, data at rest |
 | [06](bootcamp/week-06/README.md) | [Asymmetric Encryption and PKI](bootcamp/week-06/README.md) | RSA, Diffie-Hellman, digital signatures, certificates |
-| 07 | Secure Networks | Wi-Fi (WPA2/WPA3), VPN, SSH, firewalls, secure DNS |
+| [07](bootcamp/week-07/README.md) | [Secure Networks](bootcamp/week-07/README.md) | Wi-Fi (WPA2/WPA3), VPN, SSH, firewalls, secure DNS |
 | 08 | HTTPS/TLS and Post-Quantum Transition | TLS, data in transit, ML-KEM and ML-DSA (FIPS 203 and 204) |
 | 09 | Software Security I | SQL injection, XSS, CSRF: detection and mitigation |
 | 10 | Software Security II | OWASP Top 10:2025, access control, APIs |

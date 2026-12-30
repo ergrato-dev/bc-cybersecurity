@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Adivinar la clave del Wi-Fi</title>
+  <desc id="d">En WPA2 el atacante graba el saludo y prueba claves en su equipo sin límite. En WPA3 cada intento exige hablar con el punto de acceso.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="400" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Adivinar la clave del Wi-Fi</text>
+  <line x1="260" y1="131" x2="335" y2="131" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="565" y1="131" x2="640" y2="131" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="260" y1="286" x2="335" y2="286" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="565" y1="286" x2="640" y2="286" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="30" y="95" width="230" height="72" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="145" y="125.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Graba el saludo</text>
+  <text x="145" y="146.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">una sola vez</text>
+  <rect x="335" y="95" width="230" height="72" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="450" y="125.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Prueba en su equipo</text>
+  <text x="450" y="146.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">un millón por segundo</text>
+  <rect x="640" y="95" width="230" height="72" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="755" y="125.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Clave débil: cae</text>
+  <text x="755" y="146.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">el router no se entera</text>
+  <rect x="30" y="250" width="230" height="72" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="145" y="280.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Prueba una clave</text>
+  <text x="145" y="301.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">por conexión</text>
+  <rect x="335" y="250" width="230" height="72" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="450" y="280.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Punto de acceso</text>
+  <text x="450" y="301.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">responde sí o no</text>
+  <rect x="640" y="250" width="230" height="72" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="755" y="280.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Pocos intentos</text>
+  <text x="755" y="301.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">y quedan a la vista</text>
+  <text x="450" y="75" font-size="15" fill="#f85149" text-anchor="middle">WPA2: sin conexión</text>
+  <text x="450" y="230" font-size="15" fill="#3fb950" text-anchor="middle">WPA3: en línea</text>
+  <text x="450" y="365" font-size="15" fill="#9aa4af" text-anchor="middle">Con WPA2, la longitud y el azar de la contraseña son la única defensa</text>
+</svg>

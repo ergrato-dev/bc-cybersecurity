@@ -1,0 +1,15 @@
+#!/usr/sbin/nft -f
+# Reemplaza solo esta tabla. "flush ruleset" borraría también las reglas de Docker.
+table inet filtro {}
+delete table inet filtro
+
+table inet filtro {
+  chain entrada {
+    # TODO 1: niega por defecto.
+    type filter hook input priority 0; policy accept;
+
+    # TODO 2: acepta conexiones establecidas y tráfico local (lo).
+    # TODO 3: una regla por cada acceso de politica.json, con un comment que diga el motivo.
+    # TODO 4: cuenta lo que se descarta.
+  }
+}

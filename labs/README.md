@@ -1,6 +1,6 @@
 # 🧪 Entorno de prácticas
 
-Una terminal en Docker con todo lo que piden las prácticas: Python 3.14, `openssl`, `gpg`, `john` y `cryptsetup`. Así todos trabajan con las mismas versiones y nada se instala en tu equipo.
+Una terminal en Docker con todo lo que piden las prácticas: Python 3.14, `openssl`, `gpg`, `john`, `cryptsetup`, `ssh` y `nft`. Así todos trabajan con las mismas versiones y nada se instala en tu equipo.
 
 ## Requisitos
 
@@ -25,11 +25,30 @@ exit
 
 `exit` cierra y borra el contenedor. Tus archivos se conservan, porque viven en tu disco.
 
+Si ya tenías la imagen de una semana anterior, reconstrúyela cuando este archivo o el `Dockerfile` cambien:
+
+```bash
+docker compose -f labs/compose.yaml build
+```
+
+## Laboratorio de red (semana 07)
+
+Un servidor con servicios falsos y dos redes separadas, `oficina` e `invitados`, sin salida a internet:
+
+```bash
+docker compose -f labs/red.compose.yaml up -d servidor
+docker compose -f labs/red.compose.yaml run --rm oficina
+docker compose -f labs/red.compose.yaml run --rm invitado
+docker compose -f labs/red.compose.yaml down
+```
+
+El servidor tiene la capacidad `NET_ADMIN` para usar `nftables`. Solo alcanza la red de ese contenedor, no la de tu equipo.
+
 ## Problemas frecuentes
 
 | Síntoma | Causa | Solución |
 | --- | --- | --- |
-| `Permission denied` al guardar | Tu usuario de Linux no es el 1000 | Ejecuta antes `export LAB_UID=$(id -u) LAB_GID=$(id -g)` |
+| `Permission denied` al guardar | Tu usuario de Linux no es el 1000 | Ejecuta antes `export LAB_UID=$(id -u) LAB_GID=$(id -g)` y reconstruye la imagen |
 | `Cannot connect to the Docker daemon` | Docker no está en marcha | Abre Docker Desktop o inicia el servicio |
 | La imagen no refleja un cambio | Se reutiliza la imagen anterior | `docker compose -f labs/compose.yaml build` |
 

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Dónde protege cada mecanismo</title>
+  <desc id="d">DNS cifrado protege entre tu equipo y el resolvedor. DNSSEC protege entre el resolvedor y el dominio. HTTPS comprueba al sitio final.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="360" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Dónde protege cada mecanismo</text>
+  <line x1="220" y1="135" x2="355" y2="135" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="545" y1="135" x2="680" y2="135" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="125" y1="170" x2="678" y2="278" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="30" y="100" width="190" height="70" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="125" y="129.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Tu equipo</text>
+  <text x="125" y="150.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">pregunta</text>
+  <rect x="355" y="100" width="190" height="70" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="450" y="129.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Resolvedor</text>
+  <text x="450" y="150.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">busca y recuerda</text>
+  <rect x="680" y="100" width="190" height="70" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="775" y="129.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Dominio</text>
+  <text x="775" y="150.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">responde</text>
+  <rect x="680" y="240" width="190" height="70" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="775" y="269.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Sitio web</text>
+  <text x="775" y="290.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">la IP recibida</text>
+  <text x="287" y="90" font-size="15" fill="#58a6ff" text-anchor="middle">DoT o DoH</text>
+  <text x="612" y="90" font-size="15" fill="#d29922" text-anchor="middle">DNSSEC</text>
+  <text x="330" y="285" font-size="15" fill="#3fb950" text-anchor="middle">HTTPS: ¿es de verdad ese sitio?</text>
+  <text x="330" y="325" font-size="15" fill="#9aa4af" text-anchor="middle">Tres tramos, tres protecciones. Ninguna sustituye a otra.</text>
+</svg>

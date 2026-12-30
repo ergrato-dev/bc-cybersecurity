@@ -1,0 +1,57 @@
+# Laboratorio de red de la semana 07: un servidor en dos redes separadas.
+# Uso, desde la raíz del repositorio:
+#   docker compose -f labs/red.compose.yaml up -d servidor
+#   docker compose -f labs/red.compose.yaml run --rm oficina
+#   docker compose -f labs/red.compose.yaml run --rm invitado
+#   docker compose -f labs/red.compose.yaml down
+name: bc-cybersecurity-red
+
+x-base: &base
+  build:
+    context: .
+    args:
+      LAB_UID: "${LAB_UID:-1000}"
+  image: bc-cybersecurity-lab:1.1.0
+  volumes:
+    - ../bootcamp:/work
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+
+x-cliente: &cliente
+  <<: *base
+  user: "${LAB_UID:-1000}:${LAB_GID:-1000}"
+  working_dir: /work/week-07
+  stdin_open: true
+  tty: true
+  profiles: [cliente]
+
+services:
+  servidor:
+    <<: *base
+    # nftables necesita root y NET_ADMIN. Solo afecta la red de este contenedor.
+    user: root
+    cap_add: [NET_ADMIN]
+    working_dir: /work/week-07
+    volumes:
+      - ../bootcamp:/work:ro
+      - ./servicios.py:/opt/servicios.py:ro
+    command: python /opt/servicios.py
+    init: true
+    networks:
+      oficina: {ipv4_address: 172.28.10.10}
+      invitados: {ipv4_address: 172.28.20.10}
+  oficina:
+    <<: *cliente
+    networks: [oficina]
+  invitado:
+    <<: *cliente
+    networks: [invitados]
+
+# internal: ninguna de las dos redes sale a internet ni a tu equipo.
+networks:
+  oficina:
+    internal: true
+    ipam: {config: [{subnet: 172.28.10.0/24}]}
+  invitados:
+    internal: true
+    ipam: {config: [{subnet: 172.28.20.0/24}]}

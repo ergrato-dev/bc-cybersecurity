@@ -72,6 +72,6 @@ No instales la CA de práctica en equipos propios ni ajenos, y no intentes inter
 
 | ⬅️ Anterior | Inicio | Siguiente ➡️ |
 | :---: | :---: | :---: |
-| [Semana 05](../week-05/README.md) | [🏠 Bootcamp](../README.md) | Semana 07 (pendiente) |
+| [Semana 05](../week-05/README.md) | [🏠 Bootcamp](../README.md) | [Semana 07](../week-07/README.md) |
 
 <p align="center"><em>Semana 6 de 16 • Cifrado asimétrico y PKI</em></p>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">SSH autentica dos veces</title>
+  <desc id="d">Primero el servidor firma con su clave y el cliente compara la huella con known_hosts. Luego el usuario firma un reto y el servidor lo comprueba con authorized_keys.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="380" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">SSH autentica dos veces</text>
+  <line x1="610" y1="128" x2="290" y2="128" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="290" y1="278" x2="610" y2="278" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="90" width="250" height="76" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="165" y="112" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Tu equipo</text>
+  <text x="165" y="133" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">compara la huella</text>
+  <text x="165" y="154" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">known_hosts</text>
+  <rect x="610" y="90" width="250" height="76" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="735" y="112" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Servidor</text>
+  <text x="735" y="133" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">firma con su</text>
+  <text x="735" y="154" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">clave de equipo</text>
+  <rect x="40" y="240" width="250" height="76" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="165" y="262" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Tu equipo</text>
+  <text x="165" y="283" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">firma el reto con</text>
+  <text x="165" y="304" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">tu clave privada</text>
+  <rect x="610" y="240" width="250" height="76" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="735" y="262" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Servidor</text>
+  <text x="735" y="283" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">comprueba con</text>
+  <text x="735" y="304" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">authorized_keys</text>
+  <text x="450" y="112" font-size="15" fill="#3fb950" text-anchor="middle">1. «Soy el servidor»</text>
+  <text x="450" y="262" font-size="15" fill="#58a6ff" text-anchor="middle">2. «Soy Ana»</text>
+  <text x="450" y="355" font-size="15" fill="#9aa4af" text-anchor="middle">Si la huella cambia, SSH se detiene: averigua por otro canal antes de seguir</text>
+</svg>
