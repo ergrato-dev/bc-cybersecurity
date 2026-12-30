@@ -1,0 +1,22 @@
+Return-Path: <envios@mensajeria-rapida.example>
+Authentication-Results: mx.instituto.example; spf=fail; dkim=none; dmarc=fail
+From: "Mensajería Rápida" <envios@mensajeria-rapida.example>
+To: <aprendiz@instituto.example>
+Subject: Paquete retenido, revise la guía
+Date: Sat, 14 Mar 2026 22:10:00 -0500
+Message-ID: <4@servidor-desconocido.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="parte"
+
+--parte
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<p>Su paquete está retenido. Abra la guía adjunta. Contraseña: 1234</p>
+--parte
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="guia_de_envio.pdf.exe"
+Content-Transfer-Encoding: base64
+
+QXJjaGl2byBkZSBwcmFjdGljYSBpbm9mZW5zaXZvCg==
+--parte--

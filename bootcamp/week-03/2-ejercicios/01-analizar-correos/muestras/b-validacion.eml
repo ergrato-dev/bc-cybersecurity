@@ -1,0 +1,14 @@
+Return-Path: <rebotes@correo-masivo.example>
+Authentication-Results: mx.instituto.example; spf=pass; dkim=none; dmarc=fail
+From: "Banco Andino" <seguridad@banco-andino.example>
+Reply-To: <soporte@ayuda-clientes.example>
+To: <aprendiz@instituto.example>
+Subject: URGENTE: su cuenta se bloquea hoy
+Date: Thu, 12 Mar 2026 10:31:00 -0500
+Message-ID: <2@correo-masivo.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<p>Detectamos un ingreso inusual. Valide sus datos en 30 minutos o su cuenta queda suspendida.</p>
+<p><a href="https://banco-andino.example.portal-pagos.example/validar">https://www.banco-andino.example</a></p>

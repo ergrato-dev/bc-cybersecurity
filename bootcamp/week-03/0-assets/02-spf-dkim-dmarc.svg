@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Qué comprueba cada mecanismo</title>
+  <desc id="d">SPF valida el servidor contra Return-Path, DKIM valida la firma del dominio y DMARC exige que alguno coincida con el From visible. Ninguno dice si el dominio es honesto.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="420" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Qué comprueba cada mecanismo</text>
+  <line x1="290" y1="123" x2="390" y2="170" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="290" y1="253" x2="390" y2="206" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="610" y1="170" x2="700" y2="120" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="610" y1="206" x2="700" y2="256" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="80" width="250" height="86" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="165" y="107" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">SPF</text>
+  <text x="165" y="128" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">¿el servidor está autorizado?</text>
+  <text x="165" y="149" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">mira Return-Path</text>
+  <rect x="40" y="210" width="250" height="86" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="165" y="237" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">DKIM</text>
+  <text x="165" y="258" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">¿firma válida y sin cambios?</text>
+  <text x="165" y="279" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">mira el dominio firmante</text>
+  <rect x="390" y="140" width="220" height="96" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="500" y="172" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">DMARC</text>
+  <text x="500" y="193" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">¿alguno coincide con</text>
+  <text x="500" y="214" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">el From que ves?</text>
+  <rect x="700" y="80" width="170" height="70" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="785" y="109.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Coincide</text>
+  <text x="785" y="130.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">pass</text>
+  <rect x="700" y="226" width="170" height="70" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="785" y="255.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">No coincide</text>
+  <text x="785" y="276.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">cuarentena o rechazo</text>
+  <text x="450" y="350" font-size="15" fill="#e6edf3" text-anchor="middle">«pass» dice que el correo viene de ese dominio.</text>
+  <text x="450" y="380" font-size="15" fill="#d29922" text-anchor="middle">No dice que el dominio sea quien crees: compruébalo aparte.</text>
+</svg>

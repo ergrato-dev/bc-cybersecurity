@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Verificar fuera de banda</title>
+  <desc id="d">Responder por el canal del mensaje vuelve al atacante. Cortar y llamar a un número que ya se tenía llega a la persona real.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="390" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Verificar fuera de banda</text>
+  <line x1="620" y1="105" x2="212" y2="165" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="212" y1="185" x2="620" y2="140" stroke="#9aa4af" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#f)"/>
+  <line x1="210" y1="215" x2="620" y2="285" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="30" y="150" width="180" height="80" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="120" y="174" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Tú</text>
+  <text x="120" y="195" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">recibes un pedido</text>
+  <text x="120" y="216" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">urgente</text>
+  <rect x="620" y="80" width="250" height="80" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="745" y="104" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Atacante</text>
+  <text x="745" y="125" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">voz, video o correo</text>
+  <text x="745" y="146" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">del «jefe»</text>
+  <rect x="620" y="240" width="250" height="80" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="745" y="274.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Persona real</text>
+  <text x="745" y="295.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">confirma o desmiente</text>
+  <text x="390" y="105" font-size="15" fill="#9aa4af" text-anchor="middle">El pedido llega por su canal</text>
+  <text x="360" y="290" font-size="15" fill="#9aa4af" text-anchor="middle">Número que ya tenías</text>
+  <text x="450" y="365" font-size="15" fill="#d29922" text-anchor="middle">Responder por la línea punteada no verifica nada: contesta el mismo atacante.</text>
+</svg>

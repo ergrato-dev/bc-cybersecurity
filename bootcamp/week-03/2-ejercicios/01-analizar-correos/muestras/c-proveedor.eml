@@ -1,0 +1,13 @@
+Return-Path: <cartera@papeleria-n0rte.example>
+Authentication-Results: mx.instituto.example; spf=pass; dkim=pass; dmarc=pass
+From: "Cartera Papelería Norte" <cartera@papeleria-n0rte.example>
+To: <aprendiz@instituto.example>
+Subject: Cambio de cuenta para el pago de marzo
+Date: Fri, 13 Mar 2026 16:52:00 -0500
+Message-ID: <3@papeleria-n0rte.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<p>Buenas tardes. Por una auditoría, desde hoy recibimos los pagos en una cuenta nueva.</p>
+<p>Le agradezco confirmar por este medio cuando la factura quede pagada.</p>

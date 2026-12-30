@@ -16,7 +16,7 @@
 
 ---
 
-> 🚧 **Under construction: 2 of 16 weeks published.** Weeks 01 to 02 are available today; the rest are pending and their syllabus may change.
+> 🚧 **Under construction: 3 of 16 weeks published.** Weeks 01 to 03 are available today; the rest are pending and their syllabus may change.
 
 ## 📋 Description
 
@@ -111,7 +111,7 @@ bootcamp/week-XX/
 | --- | --- | --- |
 | [01](bootcamp/week-01/README.md) | [Introduction and Fundamentals](bootcamp/week-01/README.md) | CIA triad, threat modeling, risk analysis |
 | [02](bootcamp/week-02/README.md) | [Account Security](bootcamp/week-02/README.md) | Passwords, password managers, 2FA/MFA, passkeys |
-| 03 | Phishing and Social Engineering | Phishing, pretexting, AI-enabled fraud, incident reporting |
+| [03](bootcamp/week-03/README.md) | [Phishing and Social Engineering](bootcamp/week-03/README.md) | Phishing, pretexting, AI-enabled fraud, incident reporting |
 | 04 | Hashing | Cryptographic hash functions, salting, rainbow tables, password storage |
 | 05 | Symmetric Encryption | AES, authenticated modes, disk encryption, data at rest |
 | 06 | Asymmetric Encryption and PKI | RSA, Diffie-Hellman, digital signatures, certificates |

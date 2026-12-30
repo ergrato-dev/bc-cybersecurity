@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Cada fase se puede cortar</title>
+  <desc id="d">Cinco fases de un engaño y el control que corta cada una.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="330" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Cada fase se puede cortar</text>
+  <line x1="170" y1="110" x2="196" y2="110" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="346" y1="110" x2="372" y2="110" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="522" y1="110" x2="548" y2="110" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="698" y1="110" x2="724" y2="110" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="95" y1="210" x2="95" y2="142" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="271" y1="210" x2="271" y2="142" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="447" y1="210" x2="447" y2="142" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="623" y1="210" x2="623" y2="142" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="799" y1="210" x2="799" y2="142" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="20" y="80" width="150" height="60" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="95" y="115" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Investigación</text>
+  <rect x="196" y="80" width="150" height="60" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="271" y="115" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Pretexto</text>
+  <rect x="372" y="80" width="150" height="60" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="447" y="115" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Contacto</text>
+  <rect x="548" y="80" width="150" height="60" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="623" y="115" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Acción</text>
+  <rect x="724" y="80" width="150" height="60" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="799" y="115" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Provecho</text>
+  <rect x="20" y="210" width="150" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="95" y="237.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Menos datos</text>
+  <text x="95" y="258.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">a la vista</text>
+  <rect x="196" y="210" width="150" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="271" y="237.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Proceso claro</text>
+  <text x="271" y="258.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">y conocido</text>
+  <rect x="372" y="210" width="150" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="447" y="237.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Filtros, DMARC</text>
+  <text x="447" y="258.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">y reporte fácil</text>
+  <rect x="548" y="210" width="150" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="623" y="237.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Dos personas</text>
+  <text x="623" y="258.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">y passkeys</text>
+  <rect x="724" y="210" width="150" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="799" y="237.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Menos permisos</text>
+  <text x="799" y="258.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">y alertas</text>
+  <text x="450" y="310" font-size="15" fill="#9aa4af" text-anchor="middle">Arriba, lo que hace el atacante. Abajo, lo que lo detiene.</text>
+</svg>
