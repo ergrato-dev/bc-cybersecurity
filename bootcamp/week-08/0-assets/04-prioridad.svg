@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Qué migrar primero</title>
+  <desc id="d">Primero tráfico con datos de larga vida, luego dispositivos que no se actualizan, luego firmas de larga vida y al final lo demás con actualizaciones normales.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="300" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Qué migrar primero</text>
+  <line x1="220" y1="137" x2="243" y2="137" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="438" y1="137" x2="461" y2="137" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="656" y1="137" x2="679" y2="137" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="25" y="95" width="195" height="84" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="122.5" y="121" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">1. Tráfico</text>
+  <text x="122.5" y="142" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">salud, jurídico,</text>
+  <text x="122.5" y="163" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">identidad</text>
+  <rect x="243" y="95" width="195" height="84" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="340.5" y="121" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">2. Dispositivos</text>
+  <text x="340.5" y="142" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">no se actualizan,</text>
+  <text x="340.5" y="163" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">duran diez años</text>
+  <rect x="461" y="95" width="195" height="84" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="558.5" y="121" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">3. Firmas</text>
+  <text x="558.5" y="142" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">con validez</text>
+  <text x="558.5" y="163" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">de décadas</text>
+  <rect x="679" y="95" width="195" height="84" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="776.5" y="121" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">4. Lo demás</text>
+  <text x="776.5" y="142" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">con actualizaciones</text>
+  <text x="776.5" y="163" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">normales</text>
+  <text x="450" y="225" font-size="15" fill="#e6edf3" text-anchor="middle">Antes de todo: el inventario. No se migra lo que no se conoce.</text>
+  <text x="450" y="258" font-size="15" fill="#9aa4af" text-anchor="middle">Muchas veces el primer paso es actualizar la biblioteca</text>
+</svg>

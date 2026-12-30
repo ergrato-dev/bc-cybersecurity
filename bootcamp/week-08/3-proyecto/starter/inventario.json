@@ -1,0 +1,5 @@
+[
+  {"nombre": "Sitio web", "algoritmo": "X25519", "uso": "confidencialidad", "anios_util": 1, "anios_migrar": 1},
+  {"nombre": "Copias de seguridad", "algoritmo": "AES-256-GCM", "uso": "confidencialidad", "anios_util": 20, "anios_migrar": 1},
+  {"nombre": "Actas firmadas", "algoritmo": "Ed25519", "uso": "firma", "anios_util": 30, "anios_migrar": 2}
+]

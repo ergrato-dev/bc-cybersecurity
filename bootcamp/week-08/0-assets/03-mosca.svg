@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">¿Ya es tarde?</title>
+  <desc id="d">Los años de secreto más los años de migración se comparan con los años hasta la máquina cuántica. Si la suma es mayor, el dato quedará expuesto.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="330" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">¿Ya es tarde?</text>
+  <rect x="60" y="85" width="480" height="58" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="300" y="119" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Años que el dato debe ser secreto</text>
+  <rect x="540" y="85" width="200" height="58" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="640" y="119" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Años en migrar</text>
+  <rect x="60" y="185" width="520" height="58" rx="8" fill="#161b22" stroke="#6e7681" stroke-width="2"/>
+  <text x="320" y="219" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Años hasta una máquina cuántica útil</text>
+  <rect x="580" y="185" width="160" height="58" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="660" y="219" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Expuesto</text>
+  <text x="815" y="120" font-size="15" fill="#e6edf3" text-anchor="middle">necesitas</text>
+  <text x="815" y="220" font-size="15" fill="#e6edf3" text-anchor="middle">tienes</text>
+  <text x="450" y="290" font-size="15" fill="#f85149" text-anchor="middle">Lo capturado hoy se podrá leer durante el tramo rojo</text>
+</svg>

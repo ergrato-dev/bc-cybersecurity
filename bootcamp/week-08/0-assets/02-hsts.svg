@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">HSTS cierra la primera petición</title>
+  <desc id="d">Sin HSTS la primera petición sale por HTTP y un intermediario la captura. Con HSTS el navegador usa HTTPS desde el principio.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="390" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">HSTS cierra la primera petición</text>
+  <line x1="220" y1="128" x2="355" y2="128" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="545" y1="128" x2="680" y2="128" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="220" y1="278" x2="680" y2="278" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="30" y="95" width="190" height="66" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="125" y="122.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Navegador</text>
+  <text x="125" y="143.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">http://banco</text>
+  <rect x="355" y="95" width="190" height="66" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="450" y="122.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Intermediario</text>
+  <text x="450" y="143.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">lee y cambia</text>
+  <rect x="680" y="95" width="190" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="775" y="122.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Banco</text>
+  <text x="775" y="143.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">cree que todo va bien</text>
+  <rect x="30" y="245" width="190" height="66" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="125" y="272.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Navegador</text>
+  <text x="125" y="293.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">recuerda HSTS</text>
+  <rect x="680" y="245" width="190" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="775" y="272.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Banco</text>
+  <text x="775" y="293.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">solo HTTPS</text>
+  <text x="287" y="117" font-size="15" fill="#f85149" text-anchor="middle">HTTP</text>
+  <text x="612" y="117" font-size="15" fill="#3fb950" text-anchor="middle">HTTPS</text>
+  <text x="450" y="73" font-size="15" fill="#9aa4af" text-anchor="middle">Sin HSTS</text>
+  <text x="450" y="223" font-size="15" fill="#9aa4af" text-anchor="middle">Con HSTS</text>
+  <text x="450" y="267" font-size="15" fill="#3fb950" text-anchor="middle">HTTPS desde el primer byte</text>
+  <text x="450" y="360" font-size="15" fill="#9aa4af" text-anchor="middle">La primera visita de todas solo se cubre con la lista precargada</text>
+</svg>

@@ -71,6 +71,6 @@ Practica solo en los contenedores del laboratorio y en tu propia red. Capturar t
 
 | ⬅️ Anterior | Inicio | Siguiente ➡️ |
 | :---: | :---: | :---: |
-| [Semana 06](../week-06/README.md) | [🏠 Bootcamp](../README.md) | Semana 08 (pendiente) |
+| [Semana 06](../week-06/README.md) | [🏠 Bootcamp](../README.md) | [Semana 08](../week-08/README.md) |
 
 <p align="center"><em>Semana 7 de 16 • Redes seguras</em></p>
