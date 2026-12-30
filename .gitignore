@@ -216,6 +216,7 @@ node_modules/
 package-lock.json
 yarn.lock
 uv.lock
+!labs/uv.lock
 
 # -----------------------------------------------------------------------------
 # Otros
@@ -231,3 +232,6 @@ coverage/
 # Build outputs
 out/
 output/
+
+# Entregas de aprendices dentro del entorno de prácticas
+**/mi-entrega/

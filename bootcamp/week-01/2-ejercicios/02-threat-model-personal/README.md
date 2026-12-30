@@ -8,7 +8,7 @@ Aplicar el framework STRIDE para crear un modelo de amenazas de tu propia vida d
 
 ## ⏱️ Tiempo Estimado
 
-60 minutos
+120 minutos
 
 ---
 

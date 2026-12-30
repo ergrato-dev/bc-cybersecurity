@@ -1,0 +1,16 @@
+# Entorno de prácticas: terminal aislada con Python y herramientas de criptografía.
+# Uso, desde la raíz del repositorio:
+#   docker compose -f labs/compose.yaml run --rm lab
+services:
+  lab:
+    build: .
+    image: bc-cybersecurity-lab:1.0.0
+    user: "${LAB_UID:-1000}:${LAB_GID:-1000}"
+    working_dir: /work
+    volumes:
+      - ../bootcamp:/work
+    # Mínimo privilegio: el laboratorio no necesita ninguna capacidad del kernel.
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    stdin_open: true
+    tty: true

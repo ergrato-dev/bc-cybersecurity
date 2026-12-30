@@ -1,0 +1,10 @@
+# Claves prohibidas. Una por línea; las líneas con # se ignoran.
+123456789012345
+contraseña123456
+password12345678
+qwertyuiop123456
+colombia2026colombia
+administrador2026
+bienvenido123456
+iloveyou12345678
+# Agrega al menos 10 claves previsibles en tu dominio:

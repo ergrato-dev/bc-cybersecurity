@@ -8,7 +8,7 @@ Aplicar los conocimientos de la triada CIA y tipos de amenazas para analizar esc
 
 ## ⏱️ Tiempo Estimado
 
-45 minutos
+90 minutos
 
 ---
 

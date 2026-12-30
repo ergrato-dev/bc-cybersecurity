@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">TOTP: el mismo cálculo en dos lugares</title>
+  <desc id="d">El secreto compartido y la hora entre 30 entran a HMAC-SHA-1, se trunca y se toman seis dígitos. Teléfono y servidor hacen la misma cuenta y comparan.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="380" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">TOTP: el mismo cálculo en dos lugares</text>
+  <line x1="210" y1="112" x2="290" y2="155" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="210" y1="232" x2="290" y2="188" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="450" y1="170" x2="520" y2="170" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="670" y1="170" x2="740" y2="170" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="30" y="80" width="180" height="64" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="120" y="106.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Secreto</text>
+  <text x="120" y="127.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">compartido por QR</text>
+  <rect x="30" y="200" width="180" height="64" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="120" y="226.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Contador</text>
+  <text x="120" y="247.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">segundos ÷ 30</text>
+  <rect x="290" y="135" width="160" height="70" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="370" y="164.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">HMAC-SHA-1</text>
+  <text x="370" y="185.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">20 bytes</text>
+  <rect x="520" y="135" width="150" height="70" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="595" y="164.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Truncado</text>
+  <text x="595" y="185.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">4 bytes</text>
+  <rect x="740" y="135" width="130" height="70" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="805" y="164.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">492 039</text>
+  <text x="805" y="185.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">6 dígitos</text>
+  <text x="450" y="310" font-size="15" fill="#e6edf3" text-anchor="middle">El teléfono y el servidor hacen la misma cuenta por separado y el servidor compara.</text>
+  <text x="450" y="340" font-size="15" fill="#9aa4af" text-anchor="middle">No viaja el secreto. Por eso funciona en modo avión.</text>
+</svg>

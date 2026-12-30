@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Passkey: por qué falla el sitio falso</title>
+  <desc id="d">Arriba, el banco real envía un desafío, el dispositivo firma desafío y origen, y el banco acepta. Abajo, en el sitio falso no existe passkey para ese dominio y no hay nada que robar.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="470" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Passkey: por qué falla el sitio falso</text>
+  <line x1="260" y1="125" x2="640" y2="125" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <text x="450" y="116" font-size="14" fill="#9aa4af" text-anchor="middle">1. Desafío de un solo uso</text>
+  <line x1="640" y1="168" x2="260" y2="168" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <text x="450" y="159" font-size="14" fill="#9aa4af" text-anchor="middle">2. Firma (desafío + origen)</text>
+  <line x1="260" y1="335" x2="640" y2="335" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <text x="450" y="326" font-size="14" fill="#9aa4af" text-anchor="middle">1. Desafío reenviado</text>
+  <line x1="640" y1="378" x2="260" y2="378" stroke="#9aa4af" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#f)"/>
+  <text x="450" y="369" font-size="14" fill="#9aa4af" text-anchor="middle">2. Nada que firmar</text>
+  <rect x="40" y="100" width="220" height="90" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="150" y="129" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Banco real</text>
+  <text x="150" y="150" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">https://banco.example</text>
+  <text x="150" y="171" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">guarda clave pública</text>
+  <rect x="640" y="100" width="220" height="90" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="750" y="129" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Tu dispositivo</text>
+  <text x="750" y="150" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">guarda clave privada</text>
+  <text x="750" y="171" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">pide huella o PIN</text>
+  <rect x="40" y="310" width="220" height="90" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="150" y="349.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Sitio falso</text>
+  <text x="150" y="370.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">https://banc0.example</text>
+  <rect x="640" y="310" width="220" height="90" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="750" y="339" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Tu dispositivo</text>
+  <text x="750" y="360" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">busca passkey de</text>
+  <text x="750" y="381" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">banc0.example: no hay</text>
+  <text x="450" y="232" font-size="15" fill="#3fb950" text-anchor="middle">Firma válida, origen correcto y desafío sin usar: acceso concedido</text>
+  <text x="450" y="440" font-size="15" fill="#f85149" text-anchor="middle">El navegador compara el dominio. No depende de que la persona note el cero.</text>
+</svg>

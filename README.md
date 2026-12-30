@@ -16,7 +16,7 @@
 
 ---
 
-> 🚧 **En construcción: 1 de 16 semanas publicadas.** Hoy está disponible la semana 01; el resto está pendiente y su temario puede cambiar.
+> 🚧 **En construcción: 2 de 16 semanas publicadas.** Hoy están disponibles las semanas 01 a 02; el resto está pendiente y su temario puede cambiar.
 
 ## 📋 Descripción
 
@@ -110,7 +110,7 @@ bootcamp/week-XX/
 | Semana | Tema | Contenido principal |
 | --- | --- | --- |
 | [01](bootcamp/week-01/README.md) | [Introducción y fundamentos](bootcamp/week-01/README.md) | Triada CIA, threat modeling, análisis de riesgos |
-| 02 | Seguridad de cuentas | Contraseñas, gestores de contraseñas, 2FA/MFA, passkeys |
+| [02](bootcamp/week-02/README.md) | [Seguridad de cuentas](bootcamp/week-02/README.md) | Contraseñas, gestores de contraseñas, 2FA/MFA, passkeys |
 | 03 | Phishing e ingeniería social | Phishing, pretexting, fraude con IA, reporte de incidentes |
 | 04 | Hashing | Funciones hash criptográficas, sal, rainbow tables, almacenamiento de contraseñas |
 | 05 | Cifrado simétrico | AES, modos autenticados, cifrado de disco, datos en reposo |
@@ -174,13 +174,21 @@ git clone https://github.com/ergrato-dev/bc-cybersecurity.git
 cd bc-cybersecurity
 ```
 
-### 2. Navegar a la Semana Actual
+### 2. Entrar al Entorno de Prácticas
+
+```bash
+docker compose -f labs/compose.yaml run --rm lab
+```
+
+La primera vez construye la imagen. Detalles en [labs/README.md](labs/README.md).
+
+### 3. Navegar a la Semana Actual
 
 ```bash
 cd bootcamp/week-01
 ```
 
-### 3. Seguir las Instrucciones
+### 4. Seguir las Instrucciones
 
 Cada semana contiene un `README.md` con instrucciones detalladas.
 

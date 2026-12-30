@@ -111,18 +111,10 @@ git merge upstream/main
 
 ### Verificar Labs Docker
 
-> La carpeta `labs/` está planificada y aún no existe. Estos pasos aplican cuando se agregue.
-
 ```bash
 # Asegurar que los labs funcionan
-cd labs/
-docker compose up -d
-
-# Verificar que los servicios están corriendo
-docker compose ps
-
-# Limpiar después de probar
-docker compose down -v
+docker compose -f labs/compose.yaml build
+docker compose -f labs/compose.yaml run --rm lab
 ```
 
 ---
@@ -333,9 +325,12 @@ bc-cybersecurity/
 │       ├── 3-proyecto/
 │       ├── 4-recursos/
 │       └── 5-glosario/
-├── labs/                     # Planificada, aún no existe
-│   ├── docker-compose.yml
-│   └── vulnerable-apps/
+├── labs/                     # Entorno de prácticas en Docker
+│   ├── README.md
+│   ├── compose.yaml
+│   ├── Dockerfile
+│   ├── pyproject.toml
+│   └── uv.lock
 ├── CONTRIBUTING.md
 ├── CODE_OF_CONDUCT.md
 ├── LICENSE

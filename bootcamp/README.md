@@ -1,11 +1,11 @@
 # 🗓️ Índice de semanas
 
-16 semanas de 10 horas (160 horas). Publicadas: 1 de 16.
+16 semanas de 10 horas (160 horas). Publicadas: 2 de 16.
 
 | Semana | Tema | Estado |
 | --- | --- | --- |
 | [01](week-01/README.md) | [Introducción y fundamentos](week-01/README.md) | ✅ |
-| 02 | Seguridad de cuentas | 🚧 |
+| [02](week-02/README.md) | [Seguridad de cuentas](week-02/README.md) | ✅ |
 | 03 | Phishing e ingeniería social | 🚧 |
 | 04 | Hashing | 🚧 |
 | 05 | Cifrado simétrico | 🚧 |

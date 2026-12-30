@@ -216,31 +216,22 @@ nmap target.com
 
 ### Entornos Recomendados
 
-> La carpeta `labs/` está planificada y aún no existe. No la enlaces ni la menciones en los pasos para aprendices hasta crearla.
+> `labs/` contiene el entorno común de prácticas. Las aplicaciones vulnerables se agregan en las semanas que las usan.
 
 ```
 labs/
-├── docker-compose.yml        # Orquestación de servicios vulnerables
-├── vulnerable-apps/          # Aplicaciones vulnerables para práctica
-│   ├── dvwa/                 # Damn Vulnerable Web App
-│   ├── juice-shop/           # OWASP Juice Shop
-│   └── metasploitable/       # VM vulnerable
-└── scripts/
-    ├── setup.sh              # Configuración inicial
-    └── teardown.sh           # Limpieza
+├── README.md                 # Uso y problemas frecuentes
+├── compose.yaml              # Servicio lab, sin privilegios
+├── Dockerfile                # Python, openssl, gpg, john, cryptsetup
+├── pyproject.toml            # Dependencias con versión exacta
+└── uv.lock
 ```
 
 ### Docker para Labs Seguros
 
 ```bash
-# Levantar entorno de práctica aislado
-docker compose up -d
-
-# Acceder a aplicación vulnerable
-docker compose exec dvwa bash
-
-# Detener y limpiar
-docker compose down -v
+# Entrar al entorno de prácticas
+docker compose -f labs/compose.yaml run --rm lab
 ```
 
 ---

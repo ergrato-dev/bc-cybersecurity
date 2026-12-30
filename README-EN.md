@@ -16,7 +16,7 @@
 
 ---
 
-> 🚧 **Under construction: 1 of 16 weeks published.** Week 01 is available today; the rest are pending and their syllabus may change.
+> 🚧 **Under construction: 2 of 16 weeks published.** Weeks 01 to 02 are available today; the rest are pending and their syllabus may change.
 
 ## 📋 Description
 
@@ -110,7 +110,7 @@ bootcamp/week-XX/
 | Week | Topic | Main content |
 | --- | --- | --- |
 | [01](bootcamp/week-01/README.md) | [Introduction and Fundamentals](bootcamp/week-01/README.md) | CIA triad, threat modeling, risk analysis |
-| 02 | Account Security | Passwords, password managers, 2FA/MFA, passkeys |
+| [02](bootcamp/week-02/README.md) | [Account Security](bootcamp/week-02/README.md) | Passwords, password managers, 2FA/MFA, passkeys |
 | 03 | Phishing and Social Engineering | Phishing, pretexting, AI-enabled fraud, incident reporting |
 | 04 | Hashing | Cryptographic hash functions, salting, rainbow tables, password storage |
 | 05 | Symmetric Encryption | AES, authenticated modes, disk encryption, data at rest |
@@ -174,13 +174,21 @@ git clone https://github.com/ergrato-dev/bc-cybersecurity.git
 cd bc-cybersecurity
 ```
 
-### 2. Navigate to Current Week
+### 2. Enter the Practice Environment
+
+```bash
+docker compose -f labs/compose.yaml run --rm lab
+```
+
+The first run builds the image. Details in [labs/README.md](labs/README.md) (in Spanish).
+
+### 3. Navigate to Current Week
 
 ```bash
 cd bootcamp/week-01
 ```
 
-### 3. Follow Instructions
+### 4. Follow Instructions
 
 Each week contains a `README.md` with detailed instructions.
 

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Consultar una clave sin revelarla</title>
+  <desc id="d">Tu equipo calcula SHA-1, envía cinco caracteres, recibe cientos de finales y busca el suyo localmente.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="360" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Consultar una clave sin revelarla</text>
+  <line x1="340" y1="140" x2="600" y2="140" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <text x="470" y="131" font-size="14" fill="#9aa4af" text-anchor="middle">Prefijo: 5 caracteres</text>
+  <line x1="600" y1="220" x2="340" y2="220" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <text x="470" y="211" font-size="14" fill="#9aa4af" text-anchor="middle">Cientos de finales</text>
+  <rect x="40" y="80" width="300" height="200" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="190" y="143" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Tu equipo</text>
+  <text x="190" y="164" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">SHA-1 de la clave:</text>
+  <text x="190" y="185" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">5BAA6 | 1E4C9B93F3F0…</text>
+  <text x="190" y="206" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">El resto nunca sale</text>
+  <text x="190" y="227" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">Busca su final aquí</text>
+  <rect x="600" y="80" width="260" height="200" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="730" y="143" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Pwned Passwords</text>
+  <text x="730" y="164" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">Recibe solo 5BAA6</text>
+  <text x="730" y="185" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">Devuelve todos los finales</text>
+  <text x="730" y="206" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">que empiezan así</text>
+  <text x="730" y="227" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">No sabe cuál buscabas</text>
+  <text x="450" y="325" font-size="15" fill="#9aa4af" text-anchor="middle">Muchas claves comparten el mismo prefijo: eso es k-anonimato</text>
+</svg>

@@ -128,7 +128,7 @@ Al finalizar esta semana debes entregar:
 
 | ⬅️ Anterior |           Inicio            |           Siguiente ➡️            |
 | :---------: | :-------------------------: | :-------------------------------: |
-|      -      | [🏠 Bootcamp](../README.md) | Semana 02 (pendiente) |
+|      -      | [🏠 Bootcamp](../README.md) | [Semana 02](../week-02/README.md) |
 
 ---
 
