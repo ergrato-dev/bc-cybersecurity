@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Copias 3-2-1-1-0</title>
+  <desc id="d">Tres copias, en dos medios, una fuera del sitio, una que no se puede modificar y cero errores al restaurar.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="330" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Copias 3-2-1-1-0</text>
+  <rect x="20" y="90" width="158" height="80" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="99" y="124.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">3</text>
+  <text x="99" y="145.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">copias de los datos</text>
+  <rect x="195" y="90" width="158" height="80" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="274" y="124.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">2</text>
+  <text x="274" y="145.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">medios distintos</text>
+  <rect x="370" y="90" width="158" height="80" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="449" y="124.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">1</text>
+  <text x="449" y="145.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">fuera del sitio</text>
+  <rect x="545" y="90" width="158" height="80" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="624" y="124.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">1</text>
+  <text x="624" y="145.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">que no se modifica</text>
+  <rect x="720" y="90" width="158" height="80" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="799" y="124.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">0</text>
+  <text x="799" y="145.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">errores al restaurar</text>
+  <text x="450" y="220" font-size="15" fill="#f85149" text-anchor="middle">Sincronizar no es copiar: también sincroniza el borrado y el cifrado</text>
+  <text x="450" y="255" font-size="15" fill="#9aa4af" text-anchor="middle">Tras un ataque, vuelve a una copia anterior a la entrada, no a la última</text>
+  <text x="450" y="290" font-size="15" fill="#9aa4af" text-anchor="middle">La copia devuelve la operación, no la confidencialidad</text>
+</svg>

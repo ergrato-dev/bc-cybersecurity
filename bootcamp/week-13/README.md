@@ -72,6 +72,6 @@ Reunir información sobre una persona real sin su autorización puede ser delito
 
 | ⬅️ Anterior | Inicio | Siguiente ➡️ |
 | :---: | :---: | :---: |
-| [Semana 12](../week-12/README.md) | [🏠 Bootcamp](../README.md) | Semana 14 (pendiente) |
+| [Semana 12](../week-12/README.md) | [🏠 Bootcamp](../README.md) | [Semana 14](../week-14/README.md) |
 
 <p align="center"><em>Semana 13 de 16 • Privacidad</em></p>

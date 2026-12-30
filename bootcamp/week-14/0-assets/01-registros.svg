@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Los registros salen del servidor</title>
+  <desc id="d">La aplicación, el sistema y la base envían eventos a un almacén aparte donde pueden escribir y no borrar. De ahí salen las alertas.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="340" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Los registros salen del servidor</text>
+  <line x1="240" y1="101" x2="370" y2="150" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="240" y1="171" x2="370" y2="171" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="240" y1="241" x2="370" y2="192" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="590" y1="171" x2="700" y2="171" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="75" width="200" height="52" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="140" y="106" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Aplicación</text>
+  <rect x="40" y="145" width="200" height="52" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="140" y="176" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Servidor y base</text>
+  <rect x="40" y="215" width="200" height="52" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="140" y="246" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Identidad y nube</text>
+  <rect x="370" y="125" width="220" height="92" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="480" y="155" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Almacén aparte</text>
+  <text x="480" y="176" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">solo agregar</text>
+  <text x="480" y="197" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">cadena de hashes</text>
+  <rect x="700" y="135" width="170" height="72" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="785" y="165.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Reglas</text>
+  <text x="785" y="186.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">y alertas</text>
+  <text x="450" y="310" font-size="15" fill="#9aa4af" text-anchor="middle">Quien tome un servidor puede borrar lo local, no lo que ya salió</text>
+</svg>

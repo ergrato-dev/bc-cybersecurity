@@ -16,7 +16,7 @@
 
 ---
 
-> 🚧 **Under construction: 12 of 16 weeks published.** Weeks 01 to 10 and 12 to 13 are available today; the rest are pending and their syllabus may change.
+> 🚧 **Under construction: 13 of 16 weeks published.** Weeks 01 to 10 and 12 to 14 are available today; the rest are pending and their syllabus may change.
 
 ## 📋 Description
 
@@ -122,7 +122,7 @@ bootcamp/week-XX/
 | 11 | System Security | Malware, DDoS, buffer overflow, basic reverse engineering, hardening |
 | [12](bootcamp/week-12/README.md) | [Vulnerabilities and Supply Chain](bootcamp/week-12/README.md) | CVE/CVSS, prioritization, dependencies, SBOM |
 | [13](bootcamp/week-13/README.md) | [Privacy](bootcamp/week-13/README.md) | Tracking, cookies, fingerprinting, Tor, Colombian Law 1581 of 2012 |
-| 14 | Incident Detection and Response | Logs, alerts, containment, recovery, lessons learned |
+| [14](bootcamp/week-14/README.md) | [Incident Detection and Response](bootcamp/week-14/README.md) | Logs, alerts, containment, recovery, lessons learned |
 | 15 | Containers, Cloud and LLMs | Isolation, permissions, secrets, OWASP Top 10 for LLM Applications 2025 |
 | 16 | Final Project and CTF | Capstone project, basic pentesting, Capture The Flag, presentation |
 

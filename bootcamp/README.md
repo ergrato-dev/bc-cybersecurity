@@ -1,6 +1,6 @@
 # 🗓️ Índice de semanas
 
-16 semanas de 10 horas (160 horas). Publicadas: 12 de 16 (falta la 11).
+16 semanas de 10 horas (160 horas). Publicadas: 13 de 16 (falta la 11).
 
 | Semana | Tema | Estado |
 | --- | --- | --- |
@@ -17,7 +17,7 @@
 | 11 | Seguridad de sistemas | 🚧 |
 | [12](week-12/README.md) | [Vulnerabilidades y cadena de suministro](week-12/README.md) | ✅ |
 | [13](week-13/README.md) | [Privacidad](week-13/README.md) | ✅ |
-| 14 | Detección y respuesta a incidentes | 🚧 |
+| [14](week-14/README.md) | [Detección y respuesta a incidentes](week-14/README.md) | ✅ |
 | 15 | Contenedores, nube y LLM | 🚧 |
 | 16 | Proyecto final y CTF | 🚧 |
 
