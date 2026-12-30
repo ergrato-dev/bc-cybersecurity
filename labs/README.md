@@ -44,7 +44,7 @@ docker compose -f labs/red.compose.yaml down
 
 El servidor tiene la capacidad `NET_ADMIN` para usar `nftables`. Solo alcanza la red de ese contenedor, no la de tu equipo.
 
-## Laboratorio web (semanas 09 y 10)
+## Laboratorio web (semanas 09, 10, 13 y 16)
 
 Una terminal con Flask y una base PostgreSQL. Las aplicaciones son vulnerables a propósito:
 

@@ -1,0 +1,1 @@
+Valor del contrato: 90 millones. FLAG{firmado_no_es_verificado_18}

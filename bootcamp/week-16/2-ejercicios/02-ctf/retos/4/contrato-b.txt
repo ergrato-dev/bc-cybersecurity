@@ -1,0 +1,1 @@
+Valor del contrato: 50 millones. FLAG{verifica_antes_de_firmar_72}

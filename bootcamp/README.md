@@ -1,6 +1,6 @@
 # 🗓️ Índice de semanas
 
-16 semanas de 10 horas (160 horas). Publicadas: 14 de 16 (falta la 11).
+16 semanas de 10 horas (160 horas). Publicadas: 15 de 16 (falta la 11).
 
 | Semana | Tema | Estado |
 | --- | --- | --- |
@@ -19,7 +19,7 @@
 | [13](week-13/README.md) | [Privacidad](week-13/README.md) | ✅ |
 | [14](week-14/README.md) | [Detección y respuesta a incidentes](week-14/README.md) | ✅ |
 | [15](week-15/README.md) | [Contenedores, nube y LLM](week-15/README.md) | ✅ |
-| 16 | Proyecto final y CTF | 🚧 |
+| [16](week-16/README.md) | [Proyecto final y CTF](week-16/README.md) | ✅ |
 
 ✅ Publicada · 🚧 Pendiente. El temario de las semanas pendientes puede cambiar.
 

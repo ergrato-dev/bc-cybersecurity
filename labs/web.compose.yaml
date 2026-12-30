@@ -1,4 +1,4 @@
-# Laboratorio web de las semanas 09 y 10: una terminal con Flask y una base PostgreSQL.
+# Laboratorio web de las semanas 09, 10, 13 y 16: una terminal con Flask y una base PostgreSQL.
 # Uso, desde la raíz del repositorio:
 #   docker compose -f labs/web.compose.yaml run --rm --service-ports web
 #   docker compose -f labs/web.compose.yaml down --volumes

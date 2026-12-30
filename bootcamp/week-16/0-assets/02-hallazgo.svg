@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Un hallazgo, dos lectores</title>
+  <desc id="d">Título, severidad e impacto le sirven a quien decide. Dónde, pasos, causa, corrección y comprobación, a quien corrige.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="380" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Un hallazgo, dos lectores</text>
+  <rect x="60" y="95" width="340" height="48" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="230" y="124" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Título: qué puede hacer alguien</text>
+  <rect x="60" y="155" width="340" height="48" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="230" y="184" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Severidad, con su motivo</text>
+  <rect x="60" y="215" width="340" height="48" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="230" y="244" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Impacto en la organización</text>
+  <rect x="500" y="95" width="340" height="42" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="670" y="121" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Dónde</text>
+  <rect x="500" y="145" width="340" height="42" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="670" y="171" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Pasos para repetirlo</text>
+  <rect x="500" y="195" width="340" height="42" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="670" y="221" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Causa</text>
+  <rect x="500" y="245" width="340" height="42" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="670" y="271" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Corrección</text>
+  <rect x="500" y="295" width="340" height="42" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="670" y="321" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Comprobación: una prueba</text>
+  <text x="230" y="80" font-size="15" fill="#9aa4af" text-anchor="middle">Para quien decide</text>
+  <text x="670" y="80" font-size="15" fill="#9aa4af" text-anchor="middle">Para quien corrige</text>
+  <text x="230" y="320" font-size="15" fill="#9aa4af" text-anchor="middle">Si no se puede repetir, no se corrige</text>
+</svg>

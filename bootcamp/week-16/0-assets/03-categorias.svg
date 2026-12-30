@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Categorías y lo que ya estudiaste</title>
+  <desc id="d">Criptografía: semanas 4 a 6. Web: 9 y 10. Forense: 13 y 14. Fuentes abiertas: 3 y 13. Varios: 15.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="330" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Categorías y lo que ya estudiaste</text>
+  <rect x="25" y="90" width="196" height="86" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="123" y="117" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Criptografía</text>
+  <text x="123" y="138" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">semanas 04 a 06</text>
+  <text x="123" y="159" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">retos 1 a 4</text>
+  <rect x="243" y="90" width="196" height="86" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="341" y="117" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Web</text>
+  <text x="341" y="138" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">semanas 09 y 10</text>
+  <text x="341" y="159" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">ejercicio 03</text>
+  <rect x="461" y="90" width="196" height="86" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="559" y="117" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Forense</text>
+  <text x="559" y="138" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">semanas 13 y 14</text>
+  <text x="559" y="159" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">retos 5 y 6</text>
+  <rect x="679" y="90" width="196" height="86" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="777" y="117" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Varios</text>
+  <text x="777" y="138" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">semana 15</text>
+  <text x="777" y="159" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">reto 7</text>
+  <text x="450" y="225" font-size="15" fill="#9aa4af" text-anchor="middle">Leer, identificar, suponer, probar lo simple, anotar</text>
+  <text x="450" y="255" font-size="15" fill="#d29922" text-anchor="middle">15 minutos sin avanzar: cambia de reto y vuelve</text>
+  <text x="450" y="290" font-size="15" fill="#3fb950" text-anchor="middle">Casi siempre falla el uso, no el algoritmo</text>
+</svg>

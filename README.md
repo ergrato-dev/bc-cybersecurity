@@ -16,7 +16,7 @@
 
 ---
 
-> 🚧 **En construcción: 14 de 16 semanas publicadas.** Hoy están disponibles las semanas 01 a 10 y 12 a 15; el resto está pendiente y su temario puede cambiar.
+> 🚧 **En construcción: 15 de 16 semanas publicadas.** Hoy están disponibles las semanas 01 a 10 y 12 a 16; el resto está pendiente y su temario puede cambiar.
 
 ## 📋 Descripción
 
@@ -124,7 +124,7 @@ bootcamp/week-XX/
 | [13](bootcamp/week-13/README.md) | [Privacidad](bootcamp/week-13/README.md) | Tracking, cookies, fingerprinting, Tor, Ley 1581 de 2012 (Colombia) |
 | [14](bootcamp/week-14/README.md) | [Detección y respuesta a incidentes](bootcamp/week-14/README.md) | Registros, alertas, contención, recuperación, lecciones aprendidas |
 | [15](bootcamp/week-15/README.md) | [Contenedores, nube y LLM](bootcamp/week-15/README.md) | Aislamiento, permisos, secretos, OWASP Top 10 for LLM Applications 2025 |
-| 16 | Proyecto final y CTF | Proyecto integrador, pentesting básico, Capture The Flag, sustentación |
+| [16](bootcamp/week-16/README.md) | [Proyecto final y CTF](bootcamp/week-16/README.md) | Proyecto integrador, pentesting básico, Capture The Flag, sustentación |
 
 Índice de avance: [bootcamp/README.md](bootcamp/README.md).
 

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Fases de una prueba autorizada</title>
+  <desc id="d">Acordar, reconocer, buscar fallas, comprobar con el mínimo impacto, informar y repetir tras la corrección.</desc>
+  <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4af"/></marker></defs>
+  <rect width="900" height="330" fill="#0d1117"/>
+  <text x="450" y="36" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="middle">Fases de una prueba autorizada</text>
+  <line x1="148" y1="133" x2="165" y2="133" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="295" y1="133" x2="312" y2="133" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="442" y1="133" x2="459" y2="133" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="589" y1="133" x2="606" y2="133" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="736" y1="133" x2="753" y2="133" stroke="#9aa4af" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="18" y="100" width="130" height="66" rx="8" fill="#2b2110" stroke="#d29922" stroke-width="2"/>
+  <text x="83" y="127.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Acordar</text>
+  <text x="83" y="148.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">por escrito</text>
+  <rect x="165" y="100" width="130" height="66" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="230" y="127.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Reconocer</text>
+  <text x="230" y="148.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">qué hay</text>
+  <rect x="312" y="100" width="130" height="66" rx="8" fill="#16243d" stroke="#58a6ff" stroke-width="2"/>
+  <text x="377" y="127.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Buscar</text>
+  <text x="377" y="148.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">con una guía</text>
+  <rect x="459" y="100" width="130" height="66" rx="8" fill="#3a1618" stroke="#f85149" stroke-width="2"/>
+  <text x="524" y="127.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Comprobar</text>
+  <text x="524" y="148.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">mínimo impacto</text>
+  <rect x="606" y="100" width="130" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="671" y="127.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Informar</text>
+  <text x="671" y="148.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">y limpiar</text>
+  <rect x="753" y="100" width="130" height="66" rx="8" fill="#12291b" stroke="#3fb950" stroke-width="2"/>
+  <text x="818" y="127.5" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Repetir</text>
+  <text x="818" y="148.5" font-size="14" font-weight="400" fill="#9aa4af" text-anchor="middle">ya corregido</text>
+  <text x="450" y="215" font-size="15" fill="#f85149" text-anchor="middle">Sin la primera caja, las demás son un delito</text>
+  <text x="450" y="250" font-size="15" fill="#9aa4af" text-anchor="middle">Bitácora en todas: hora, acción, cuenta</text>
+  <text x="450" y="285" font-size="15" fill="#9aa4af" text-anchor="middle">Demostrar el riesgo, no causar el daño</text>
+</svg>

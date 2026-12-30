@@ -72,6 +72,6 @@ No pruebes inyecciones en asistentes de empresas sin autorización: puede ser ac
 
 | ⬅️ Anterior | Inicio | Siguiente ➡️ |
 | :---: | :---: | :---: |
-| [Semana 14](../week-14/README.md) | [🏠 Bootcamp](../README.md) | Semana 16 (pendiente) |
+| [Semana 14](../week-14/README.md) | [🏠 Bootcamp](../README.md) | [Semana 16](../week-16/README.md) |
 
 <p align="center"><em>Semana 15 de 16 • Contenedores, nube y LLM</em></p>
